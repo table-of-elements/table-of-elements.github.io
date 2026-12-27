@@ -1,0 +1,178 @@
+# Reference Hub: 8 Domänen, 88 Referenzen.
+# Quelle: Reference Hub – Content Roadmap v1.4 (26.12.2026).
+# title = Eigenname (für beide Sprachen gleich), sub_de / sub_en = Zusatz (optional),
+# draft = Domäne noch im Entwurf,
+# url = Link zur englischen Detailseite (optional). Erst mit url wird die Kachel in
+# beiden Sprachen anklickbar, sonst ist sie grau.
+- id: '01'
+  title_de: Projektmanagement
+  title_en: Project Management
+  text_de: Projekte planen, steuern und zum Ergebnis bringen. Der ISO-Überblick deckt auch Programme, Portfolios und Governance ab.
+  text_en: Planning, governing and delivering projects. The ISO overview also covers programmes, portfolios and governance.
+  color: '#2b3a67'
+  groups:
+    - items:
+        - { title: PMBOK Guide, sub_de: 'PMI · 8. Ausgabe (2025)', sub_en: PMI · Eighth Edition (2025), url: /en/reference-hub/pmbok/ }
+        - { title: IPMA ICB, sub_de: IPMA · ICB5 (2026), sub_en: IPMA · ICB5 (2026), url: /en/reference-hub/ipma-icb/ }
+        - { title: PRINCE2, sub_de: PeopleCert · Version 7, sub_en: PeopleCert · Version 7, url: /en/reference-hub/prince2/ }
+        - { title: Agile, sub_de: 'Verschiedene Autoren · inkl. Management 3.0 und Flight Levels', sub_en: 'Various authors · incl. Management 3.0 and Flight Levels', url: /en/reference-hub/agile/ }
+        - { title: ISO 21500, sub_de: ISO · Normenfamilie zum Projektmanagement, sub_en: ISO · Project management family of standards, url: /en/reference-hub/iso-21500/ }
+        - { title: Table of PM Elements, sub_de: 'Unser eigenes Werk · 132 Methoden, Tools und Techniken', sub_en: 'Our own work · 132 methods, tools and techniques', url: /en/reference-hub/table-of-pm-elements/ }
+- id: '02'
+  title_de: IT-Service-Management & IT-Governance
+  title_en: IT Service Management & IT Governance
+  text_de: IT-Services gestalten, erbringen, steuern und verbessern.
+  text_en: Designing, delivering, governing and improving IT services.
+  color: '#1f6f8b'
+  groups:
+    - items:
+        - { title: ITIL }
+        - { title: COBIT 7 }
+        - { title: ISO/IEC 20000, sub_de: Service-Management, sub_en: Service management }
+        - { title: 'ISO/IEC 38500:2024', sub_de: IT-Governance, sub_en: IT governance }
+        - { title: FitSM, sub_de: 3.x-Familie, sub_en: 3.x family }
+        - { title: SIAM, sub_de: Body of Knowledge 2025, sub_en: 2025 Body of Knowledge }
+        - { title: VeriSM }
+- id: '03'
+  title_de: Cybersecurity & Informationssicherheit
+  title_en: Cybersecurity & Information Security
+  text_de: Informationen, Systeme und Infrastruktur vor Bedrohungen schützen.
+  text_en: Protecting information, systems and infrastructure against threats.
+  color: '#a23b52'
+  groups:
+    - items:
+        - { title: ISO/IEC 27000, sub_de: Normenfamilie (Auswahl), sub_en: Family of standards (selection) }
+        - { title: NIST CSF 2.0, sub_de: Cybersecurity Framework, sub_en: Cybersecurity Framework }
+        - { title: NIST SP 800, sub_de: Publikationsreihe (Auswahl), sub_en: Publication series (selection) }
+        - { title: BSI IT-Grundschutz, sub_de: 200er-Reihe / Grundschutz++, sub_en: 200 series / Grundschutz++ }
+        - { title: CIS Controls 8.1 }
+        - { title: MITRE ATT&CK }
+        - { title: MITRE D3FEND }
+        - { title: OWASP, sub_de: Anwendungssicherheit (Auswahl), sub_en: Application security (selection) }
+        - { title: IEC 62443, sub_de: Industrielle Cybersecurity (Auswahl), sub_en: Industrial cybersecurity (selection) }
+        - { title: CSA CCM 4.1, sub_de: Cloud Controls Matrix, sub_en: Cloud Controls Matrix }
+        - { title: Zero Trust, sub_de: Auswahl, sub_en: Selection }
+        - { title: SABSA, sub_de: Öffentlicher Überblick, sub_en: Public overview }
+- id: '04'
+  title_de: Qualitätsmanagement & Prozessverbesserung
+  title_en: Quality Management & Process Improvement
+  text_de: Qualität steuern, Prozesse und Leistung der Organisation verbessern.
+  text_en: Managing quality and improving organizational processes and performance.
+  color: '#3d7a4f'
+  groups:
+    - items:
+        - { title: ISO 9000 / 9001, sub_de: Qualitätsmanagement, sub_en: Quality management }
+        - { title: ISO 19011, sub_de: Audits von Managementsystemen, sub_en: Management system auditing }
+        - { title: EFQM Model 2025, sub_de: Öffentlicher Überblick, sub_en: Public overview }
+        - { title: TQM, sub_de: Total Quality Management, sub_en: Total Quality Management }
+        - { title: Six Sigma }
+        - { title: Lean Management }
+        - { title: Kaizen }
+        - { title: Toyota Production System }
+        - { title: TOC, sub_de: Theory of Constraints, sub_en: Theory of Constraints }
+        - { title: CMMI 3.0, sub_de: Öffentlicher Überblick, sub_en: Public overview }
+        - { title: Automotive SPICE 4.1 }
+- id: '05'
+  title_de: Risikomanagement & Resilienz
+  title_en: Risk Management & Business Resilience
+  text_de: Mit Unsicherheit umgehen und die Organisation handlungsfähig halten.
+  text_en: Managing uncertainty and maintaining organizational continuity and resilience.
+  color: '#b0641c'
+  groups:
+    - items:
+        - { title: ISO 31000, sub_de: Risikomanagement, sub_en: Risk management }
+        - { title: IEC 31010, sub_de: Verfahren zur Risikobeurteilung, sub_en: Risk assessment techniques }
+        - { title: COSO ERM, sub_de: Unternehmensweites Risikomanagement, sub_en: Enterprise risk management }
+        - { title: ISO 22301, sub_de: Business Continuity Management, sub_en: Business continuity management }
+        - { title: ISO 22316, sub_de: Organisationale Resilienz, sub_en: Organizational resilience }
+        - { title: Three Lines Model, sub_de: IIA, sub_en: IIA }
+        - { title: FAIR, sub_de: Quantitative Analyse von Informationsrisiken, sub_en: Quantitative information risk analysis }
+- id: '06'
+  title_de: Regulatorik & Compliance
+  title_en: Regulatory & Compliance
+  text_de: Gesetzliche, regulatorische und weitere Pflichten erkennen und umsetzen.
+  text_en: Identifying and addressing legal, regulatory and other compliance obligations.
+  color: '#6a4c93'
+  groups:
+    - title_de: Datenschutz
+      title_en: Data privacy
+      items:
+        - { title: DSGVO / GDPR, sub_de: Datenschutz-Grundverordnung, sub_en: General Data Protection Regulation }
+        - { title: BDSG, sub_de: Bundesdatenschutzgesetz, sub_en: German Federal Data Protection Act }
+        - { title: ISO/IEC 27701, sub_de: Datenschutz-Managementsystem, sub_en: Privacy information management }
+    - title_de: Exportkontrolle
+      title_en: Export control
+      items:
+        - { title: EU Dual-Use, sub_de: EU-Dual-Use-Verordnung, sub_en: EU Dual-Use Regulation }
+        - { title: AWG / AWV, sub_de: Außenwirtschaftsrecht, sub_en: German foreign trade law }
+        - { title: EAR, sub_de: US Export Administration Regulations, sub_en: US Export Administration Regulations }
+        - { title: ECCN, sub_de: Export Control Classification Number, sub_en: Export Control Classification Number }
+        - { title: ITAR, sub_de: US-Rüstungsexportkontrolle, sub_en: US defense export control }
+    - title_de: Cybersecurity-Regulierung
+      title_en: Cybersecurity regulation
+      items:
+        - { title: NIS2, sub_de: Deutschland, sub_en: Germany }
+        - { title: DORA, sub_de: Digital Operational Resilience Act, sub_en: Digital Operational Resilience Act }
+        - { title: CRA, sub_de: Cyber Resilience Act, sub_en: Cyber Resilience Act }
+    - title_de: KI-Regulierung & Governance
+      title_en: AI regulation & governance
+      items:
+        - { title: EU AI Act, sub_de: KI-Verordnung, sub_en: AI regulation }
+        - { title: ISO/IEC 42001, sub_de: KI-Managementsystem, sub_en: AI management system }
+        - { title: ISO/IEC 23894, sub_de: KI-Risikomanagement, sub_en: AI risk management }
+        - { title: NIST AI RMF, sub_de: AI Risk Management Framework, sub_en: AI Risk Management Framework }
+        - { title: OWASP GenAI Security }
+    - title_de: Compliance-Management
+      title_en: Compliance management
+      items:
+        - { title: ISO 37301, sub_de: Compliance-Management, sub_en: Compliance management }
+        - { title: ISO 37001, sub_de: Korruptionsbekämpfung, sub_en: Anti-bribery management }
+- id: '07'
+  title_de: Nachhaltigkeit & integrierte Managementsysteme
+  title_en: Sustainability & Integrated Management Systems
+  text_de: Managementsysteme verbinden und ökologische wie soziale Verantwortung steuern.
+  text_en: Integrating management systems and managing environmental and social responsibilities.
+  color: '#4d7c0f'
+  groups:
+    - items:
+        - { title: ISO Harmonized Structure, sub_de: Gemeinsame Struktur der ISO-Normen, sub_en: Common structure of ISO standards }
+        - { title: 'ISO 14001:2026', sub_de: Umweltmanagement, sub_en: Environmental management }
+        - { title: ISO 50001, sub_de: Energiemanagement, sub_en: Energy management }
+        - { title: ISO 45001, sub_de: Arbeitsschutz, sub_en: Occupational health and safety }
+        - { title: ISO 26000, sub_de: Gesellschaftliche Verantwortung, sub_en: Social responsibility }
+        - { title: ESG, sub_de: 'Environmental, Social, Governance', sub_en: 'Environmental, Social, Governance' }
+        - { title: GRI Standards }
+        - { title: GHG Protocol, sub_de: Treibhausgasbilanzierung, sub_en: Greenhouse gas accounting }
+        - { title: CSRD / ESRS, sub_de: Nachhaltigkeitsberichterstattung, sub_en: Sustainability reporting }
+        - { title: IMS, sub_de: Integrierte Managementsysteme, sub_en: Integrated management systems }
+- id: '08'
+  title_de: Unternehmensarchitektur & Software Engineering
+  title_en: Enterprise Architecture & Software Engineering
+  text_de: Organisation und Technik gestalten, Software und Systeme über den gesamten Lebenszyklus entwickeln.
+  text_en: Designing organizational and technical architectures and developing software and systems across their lifecycles.
+  color: '#475569'
+  draft: true
+  groups:
+    - title_de: Unternehmensarchitektur & Business-Analyse
+      title_en: Enterprise architecture & business analysis
+      items:
+        - { title: TOGAF }
+        - { title: ArchiMate 4 }
+        - { title: Zachman Framework }
+        - { title: BIZBOK }
+        - { title: BABOK }
+        - { title: BPMN }
+        - { title: DMN }
+        - { title: UML }
+    - title_de: Software & Systems Engineering
+      title_en: Software & systems engineering
+      items:
+        - { title: SWEBOK }
+        - { title: INCOSE Handbook, sub_de: Systems Engineering, sub_en: Systems engineering }
+        - { title: ISO/IEC/IEEE 12207, sub_de: Software-Lebenszyklus, sub_en: Software lifecycle }
+        - { title: ISO/IEC/IEEE 15288, sub_de: System-Lebenszyklus, sub_en: Systems lifecycle }
+        - { title: ISO/IEC 25010, sub_de: Produktqualität, sub_en: Product quality }
+        - { title: DevOps / DevSecOps }
+        - { title: SRE, sub_de: Site Reliability Engineering, sub_en: Site Reliability Engineering }
+        - { title: DORA Metrics, sub_de: Kennzahlen zur Softwarelieferung, sub_en: Software delivery metrics }
+        - { title: Platform Engineering }

@@ -1,0 +1,65 @@
+---
+layout: default
+---
+{% comment %} Detailseite einer Referenz (nur Englisch). Inhalt: _pages/en/reference-hub/*.html {% endcomment %}
+{% for d in site.data.reference_hub %}{% if d.id == page.domain %}{% assign hub_domain = d %}{% endif %}{% endfor %}
+<nav class="toe-hub-crumb" aria-label="Breadcrumb">
+  <a href="{{ '/en/reference-hub/' | relative_url }}">Reference Hub</a> ›
+  <a href="{{ '/en/reference-hub/' | relative_url }}#domain-{{ hub_domain.id }}">{{ hub_domain.id }} {{ hub_domain.title_en | escape }}</a>
+  <a class="toe-hub-crumb-de" href="{{ '/de/reference-hub/' | relative_url }}" lang="de" hreflang="de">Zur deutschen Übersicht</a>
+</nav>
+<h1>{{ page.title | escape }}</h1>
+<p class="toe-hub-subtitle">{{ page.subtitle | escape }}</p>
+{% if page.notice %}<p class="toe-hub-key">{{ page.notice | escape }}</p>
+{% endif %}<nav class="toe-hub-sections" aria-label="Sections">
+  {% for s in site.data.reference_hub_structure %}
+    <a href="#{{ s.id }}"><span class="toe-hub-step" style="background:{{ s.color }}">{{ forloop.index }}</span>{{ s.title_en | escape }}</a>
+  {% endfor %}
+</nav>
+<div class="toe-hub-content">
+  {{ content }}
+</div>
+{% capture hub_subject %}Reference Hub: {{ page.title }}{% endcapture %}
+<p class="toe-hub-wip"><strong>Found a mistake or have a suggestion?</strong> Please let us know: <a href="mailto:{{ site.email }}?subject={{ hub_subject | uri_escape }}">{{ site.email }}</a></p>
+<h2 class="toe-hub-more">More in {{ hub_domain.title_en | escape }}</h2>
+<ul class="toe-hub-grid" style="--toe-hub-color:{{ hub_domain.color }}">
+  {% for g in hub_domain.groups %}
+    {% for r in g.items %}
+      {% if r.url and r.url != page.url %}
+        <li><a class="toe-hub-ref" href="{{ r.url | relative_url }}"><strong>{{ r.title | escape }}</strong>{% if r.sub_en %}<span>{{ r.sub_en | escape }}</span>{% endif %}</a></li>
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+</ul>
+
+<dialog id="toe-hub-dialog" aria-label="Enlarged graphic">
+  <button type="button" class="btn btn-primary">Close</button>
+  <div></div>
+</dialog>
+<script>
+  (function () {
+    var dialog = document.getElementById('toe-hub-dialog');
+    if (!dialog.showModal) return; // ältere Browser öffnen die Grafik als eigene Seite
+    var box = dialog.querySelector('div');
+    function show(node) {
+      box.replaceChildren(node);
+      dialog.showModal();
+    }
+    document.querySelectorAll('[data-hub-zoom]').forEach(function (link) {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        var img = document.createElement('img');
+        img.src = link.href;
+        img.alt = link.querySelector('img').alt;
+        show(img);
+      });
+    });
+    document.querySelectorAll('[data-hub-map] button').forEach(function (button) {
+      button.addEventListener('click', function () {
+        show(button.parentNode.querySelector('svg').cloneNode(true));
+      });
+    });
+    dialog.querySelector('button').addEventListener('click', function () { dialog.close(); });
+    dialog.addEventListener('click', function (event) { if (event.target === dialog) dialog.close(); });
+  })();
+</script>
