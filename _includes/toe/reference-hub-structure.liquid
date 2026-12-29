@@ -1,0 +1,12 @@
+{% comment %} Standardaufbau der Referenzseiten als sieben Karten. Inhalte: _data/reference_hub_structure.yml {% endcomment %}
+{% assign hub_title = 'title_' | append: page.lang %}
+{% assign hub_text = 'text_' | append: page.lang %}
+<ol class="toe-hub-structure">
+  {% for s in site.data.reference_hub_structure %}
+    <li>
+      <span class="toe-hub-step" style="background:{{ s.color }}">{{ forloop.index }}</span>
+      <strong>{{ s[hub_title] | escape }}</strong>
+      <span>{{ s[hub_text] | escape }}</span>
+    </li>
+  {% endfor %}
+</ol>

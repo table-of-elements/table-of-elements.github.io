@@ -114,3 +114,522 @@
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
 }
+
+// Reference Hub (/de/reference-hub/, /en/reference-hub/)
+
+.toe-hub-wip {
+  background: #fff9e8;
+  border-left: 3px solid #e6c65c;
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin: 24px 0 36px;
+}
+
+.toe-hub-domain {
+  margin-bottom: 40px;
+  scroll-margin-top: 80px;
+}
+
+.toe-hub-head {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+
+  h2 {
+    font-size: 22px;
+    margin: 0 0 4px;
+  }
+
+  p {
+    margin: 0;
+    color: #55607a;
+  }
+}
+
+.toe-hub-num {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  background: var(--toe-hub-color);
+  color: #fff;
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.toe-hub-count {
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.toe-hub-draft {
+  border: 1px solid #b7c1d8;
+  border-radius: 20px;
+  padding: 1px 9px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.toe-hub-group h3 {
+  font-size: 15px;
+  margin: 18px 0 8px;
+}
+
+.toe-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toe-hub-ref {
+  display: block;
+  height: 100%;
+  background: #fff;
+  border: 1px solid #cfd6e6;
+  border-radius: 8px;
+  padding: 10px 14px;
+  line-height: 1.35;
+  color: var(--toe-cta);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+
+  strong,
+  span {
+    display: block;
+  }
+
+  strong {
+    font-weight: 700;
+  }
+
+  span {
+    font-size: 13.5px;
+    color: #55607a;
+  }
+}
+
+a.toe-hub-ref:hover,
+a.toe-hub-ref:focus {
+  border-color: var(--toe-hub-color);
+  box-shadow: 0 4px 12px rgba(28, 34, 48, 0.12);
+  text-decoration: none;
+}
+
+.toe-hub-ref-open {
+  background: #e6e8ed;
+  border-color: #e6e8ed;
+  color: #55607a;
+}
+
+.toe-hub-note {
+  color: #55607a;
+  font-size: 14px;
+}
+
+.toe-hub-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  flex: 0 1 300px;
+
+  span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 800;
+    font-size: 18px;
+  }
+}
+
+// Reference Hub: Standardaufbau und Detailseiten
+
+.toe-hub-step {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  color: #1c2230;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.toe-hub-structure {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    background: #fff;
+    border: 1px solid #e4e7ee;
+    border-radius: 8px;
+    padding: 12px;
+    line-height: 1.35;
+  }
+
+  strong {
+    display: block;
+    font-weight: 700;
+    font-size: 14.5px;
+    margin-top: 10px;
+  }
+
+  strong + span {
+    font-size: 13.5px;
+    color: #55607a;
+  }
+}
+
+.toe-hub-crumb {
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.toe-hub-crumb-de {
+  float: right;
+}
+
+.toe-hub-subtitle {
+  color: #55607a;
+  font-size: 18px;
+}
+
+.toe-hub-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 8px;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    border: 1px solid #cfd6e6;
+    border-radius: 8px;
+    padding: 5px 12px 5px 6px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+}
+
+.toe-hub-content {
+  h2 {
+    border-radius: 8px;
+    color: #1c2230;
+    font-size: 24px;
+    margin: 48px 0 20px;
+    padding: 12px 18px;
+    scroll-margin-top: 84px;
+  }
+
+  h3 {
+    font-size: 20px;
+    margin: 32px 0 12px;
+  }
+
+  h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 20px 0 10px;
+  }
+
+  th,
+  td {
+    border-bottom: 1px solid #d5dae5;
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    font-weight: 700;
+  }
+
+  // Farbe bleibt den Abschnittsbalken und Grafiken vorbehalten, Tabellen sind grau
+  th {
+    background: #e6e8ed;
+  }
+
+  td,
+  th[scope="row"] {
+    background: #fff;
+  }
+
+  .toe-hub-group-row {
+    background: #f1f2f5;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}
+
+.toe-hub-table {
+  margin-bottom: 16px;
+  overflow-x: auto;
+
+  table {
+    border-collapse: collapse;
+    font-size: 15px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .toe-hub-table th,
+  .toe-hub-table td {
+    min-width: 130px;
+  }
+}
+
+.toe-hub-table th span {
+  font-size: 13.5px;
+  font-weight: 400;
+}
+
+.toe-hub-key {
+  background: #e9edf5;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 16px 20px;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.toe-hub-small,
+.toe-hub-version {
+  color: #55607a;
+  font-size: 14px;
+}
+
+.toe-hub-list {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+
+  li {
+    margin-bottom: 8px;
+    padding-left: 22px;
+    position: relative;
+
+    &::before {
+      background: var(--toe-hub-dot);
+      content: "";
+      height: 10px;
+      left: 0;
+      position: absolute;
+      top: 7px;
+      width: 10px;
+    }
+  }
+}
+
+.toe-hub-cards,
+.toe-hub-boxes {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+
+  li {
+    background: #fff;
+    border: 1px solid #e4e7ee;
+    border-left: 8px solid var(--toe-hub-dot);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 12px 14px;
+  }
+}
+
+.toe-hub-boxes {
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+
+  li {
+    border: 0;
+  }
+
+  a {
+    color: #1c2230;
+    text-decoration: none;
+  }
+}
+
+.toe-hub-cols {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-bottom: 16px;
+
+  .toe-hub-col {
+    background: #fff;
+    border: 1px solid #e4e7ee;
+    border-radius: 8px;
+    font-size: 15px;
+    overflow: hidden;
+  }
+
+  h4 {
+    background: #e6e8ed;
+    margin: 0 0 12px;
+    padding: 9px 16px;
+  }
+
+  .toe-hub-list,
+  p {
+    margin: 0 16px 12px;
+  }
+}
+
+.toe-hub-stepbox {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.toe-hub-fig {
+  background: #fff;
+  border: 1px solid #e4e7ee;
+  border-radius: 8px;
+  margin: 0 0 16px;
+  padding: 10px;
+
+  a {
+    cursor: zoom-in;
+    display: block;
+  }
+
+  img {
+    display: block;
+    height: auto;
+    width: 100%;
+  }
+}
+
+.toe-hub-fig svg {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.toe-hub-content .toe-hub-fig svg a {
+  text-decoration: none;
+}
+
+.toe-hub-fig svg a:hover text,
+.toe-hub-fig svg a:focus text,
+#toe-hub-dialog svg a:hover text,
+#toe-hub-dialog svg a:focus text {
+  text-decoration: underline;
+}
+
+.toe-hub-fig button {
+  display: block;
+  margin: 10px 0 0 auto;
+}
+
+.toe-hub-fig-s {
+  max-width: 460px;
+}
+
+#toe-hub-dialog {
+  border: 0;
+  border-radius: 8px;
+  max-height: 96vh;
+  max-width: 95vw;
+  overflow: auto;
+  padding: 12px;
+  width: 95vw;
+
+  &::backdrop {
+    background: rgba(28, 34, 48, 0.7);
+  }
+
+  button {
+    display: block;
+    margin: 0 0 8px auto;
+  }
+
+  div {
+    overflow-x: auto;
+  }
+
+  img,
+  svg {
+    display: block;
+    height: auto;
+    margin: 0 auto;
+    min-width: 1000px;
+    width: 100%;
+  }
+}
+
+.toe-hub-details {
+  background: #fff;
+  border: 1px solid #cfd6e6;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  padding: 0 16px;
+
+  summary {
+    cursor: pointer;
+    font-weight: 700;
+    padding: 12px 0;
+  }
+}
+
+.toe-hub-manifesto {
+  background: #fff;
+  border: 1px solid #e4e7ee;
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin: 0 0 16px;
+  font-size: 16px;
+
+  p {
+    margin: 0 0 14px;
+  }
+
+  footer {
+    font-size: 13px;
+    color: #55607a;
+  }
+}
+
+.toe-hub-more {
+  font-size: 20px;
+  margin: 32px 0 12px;
+}
+
+// Menü: Einträge einzeilig halten, seit der Reference Hub dazugekommen ist
+
+@media (min-width: 992px) {
+  .navbar.navbar-light .navbar-nav .nav-link {
+    white-space: nowrap;
+    padding-left: 0.4rem;
+    padding-right: 0.4rem;
+  }
+
+  .navbar .navbar-brand img {
+    margin-right: 12px !important;
+  }
+}

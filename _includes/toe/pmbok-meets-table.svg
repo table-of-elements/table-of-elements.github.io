@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1498 1299" role="group" aria-label="PMBOK process map with supporting Table of Elements methods" font-family="Arial, Helvetica, sans-serif">
+<rect width="132" height="44" rx="4" fill="#1c2230"/>
+<text x="10.0" y="26.0" font-size="11.5" font-weight="700" fill="#fff">Domain / focus area</text>
+<path d="M138.0 0H334.0L346.0 22.0L334.0 44H138.0Z" fill="#c1e5ff"/>
+<text x="237.0" y="21.0" font-size="15" font-weight="700" text-anchor="middle" fill="#1c2230">Initiating</text>
+<text x="237.0" y="37.0" font-size="11.5" text-anchor="middle" fill="#1c2230">2 processes</text>
+<path d="M350.0 0H828.0L840.0 22.0L828.0 44H350.0Z" fill="#89ffd7"/>
+<text x="590.0" y="21.0" font-size="15" font-weight="700" text-anchor="middle" fill="#1c2230">Planning</text>
+<text x="590.0" y="37.0" font-size="11.5" text-anchor="middle" fill="#1c2230">19 processes</text>
+<path d="M844.0 0H1055.0L1067.0 22.0L1055.0 44H844.0Z" fill="#f4f49f"/>
+<text x="950.5" y="21.0" font-size="15" font-weight="700" text-anchor="middle" fill="#1c2230">Executing</text>
+<text x="950.5" y="37.0" font-size="11.5" text-anchor="middle" fill="#1c2230">8 processes</text>
+<path d="M1071.0 0H1292.0L1304.0 22.0L1292.0 44H1071.0Z" fill="#efba81"/>
+<text x="1182.5" y="21.0" font-size="15" font-weight="700" text-anchor="middle" fill="#1c2230">Monitoring and Controlling</text>
+<text x="1182.5" y="37.0" font-size="11.5" text-anchor="middle" fill="#1c2230">10 processes</text>
+<path d="M1308.0 0H1484.0L1496.0 22.0L1484.0 44H1308.0Z" fill="#f58e97"/>
+<text x="1397.0" y="21.0" font-size="15" font-weight="700" text-anchor="middle" fill="#1c2230">Closing</text>
+<text x="1397.0" y="37.0" font-size="11.5" text-anchor="middle" fill="#1c2230">1 process</text>
+<rect y="50" width="132" height="260" rx="4" fill="#a8cfff"/>
+<text x="10.0" y="185.0" font-size="15.5" font-weight="700" fill="#1c2230">Governance</text>
+<rect x="138" y="50" width="206" height="260" rx="4" fill="#f1f2f5"/>
+<rect x="146" y="58" width="190" height="42" rx="5" fill="#a8cfff"/>
+<text x="156.0" y="83.8" font-size="13.5" font-weight="700" fill="#1c2230">Initiate Project or Phase</text>
+<a href="/en/elements/PC/">
+<text x="156.0" y="117.0" font-size="11.5" fill="#434c61">– Project Charter (PC)</text>
+</a>
+<a href="/en/elements/PCN/">
+<text x="156.0" y="132.0" font-size="11.5" fill="#434c61">– Project Canvas (PCN)</text>
+</a>
+<rect x="350" y="50" width="488" height="260" rx="4" fill="#f1f2f5"/>
+<rect x="358" y="58" width="232" height="42" rx="5" fill="#a8cfff"/>
+<text x="368.0" y="83.8" font-size="13.5" font-weight="700" fill="#1c2230">Integrate and Align Project Plans</text>
+<a href="/en/elements/PMA/">
+<text x="368.0" y="117.0" font-size="11.5" fill="#434c61">– Project Manual (PMA)</text>
+</a>
+<rect x="598" y="58" width="232" height="42" rx="5" fill="#a8cfff"/>
+<text x="608.0" y="83.8" font-size="13.5" font-weight="700" fill="#1c2230">Plan Sourcing Strategy</text>
+<a href="/en/elements/AE/">
+<text x="608.0" y="117.0" font-size="11.5" fill="#434c61">– Alternative Evaluation (AE)</text>
+</a>
+<rect x="844" y="50" width="221" height="260" rx="4" fill="#f1f2f5"/>
+<rect x="852" y="58" width="205" height="42" rx="5" fill="#a8cfff"/>
+<text x="862.0" y="83.8" font-size="13.5" font-weight="700" fill="#1c2230">Manage Project Execution</text>
+<a href="/en/elements/TA/">
+<text x="862.0" y="117.0" font-size="11.5" fill="#434c61">– Taskboard (TA)</text>
+</a>
+<rect x="852" y="137" width="205" height="42" rx="5" fill="#a8cfff"/>
+<text x="862.0" y="162.8" font-size="13.5" font-weight="700" fill="#1c2230">Manage Quality Assurance</text>
+<a href="/en/elements/AU/">
+<text x="862.0" y="196.0" font-size="11.5" fill="#434c61">– Audit (AU)</text>
+</a>
+<a href="/en/elements/DC/">
+<text x="862.0" y="211.0" font-size="11.5" fill="#434c61">– Deming-Circle (DC)</text>
+</a>
+<rect x="852" y="231" width="205" height="42" rx="5" fill="#a8cfff"/>
+<text x="862.0" y="256.8" font-size="13.5" font-weight="700" fill="#1c2230">Manage Project Knowledge</text>
+<a href="/en/elements/LL/">
+<text x="862.0" y="290.0" font-size="11.5" fill="#434c61">– Lessons Learned (LL)</text>
+</a>
+<rect x="1071" y="50" width="231" height="260" rx="4" fill="#f1f2f5"/>
+<rect x="1079" y="58" width="215" height="42" rx="5" fill="#a8cfff"/>
+<text x="1089.0" y="75.8" font-size="13.5" font-weight="700" fill="#1c2230">Monitor and Control Project</text>
+<text x="1089.0" y="91.8" font-size="13.5" font-weight="700" fill="#1c2230">Performance</text>
+<a href="/en/elements/SR/">
+<text x="1089.0" y="117.0" font-size="11.5" fill="#434c61">– Status Report (SR)</text>
+</a>
+<a href="/en/elements/QG/">
+<text x="1089.0" y="132.0" font-size="11.5" fill="#434c61">– Quality Gate (QG)</text>
+</a>
+<rect x="1079" y="152" width="215" height="42" rx="5" fill="#a8cfff"/>
+<text x="1089.0" y="169.8" font-size="13.5" font-weight="700" fill="#1c2230">Assess and Implement</text>
+<text x="1089.0" y="185.8" font-size="13.5" font-weight="700" fill="#1c2230">Changes</text>
+<a href="/en/elements/RFC/">
+<text x="1089.0" y="211.0" font-size="11.5" fill="#434c61">– Request for Change (RFC)</text>
+</a>
+<rect x="1308" y="50" width="186" height="260" rx="4" fill="#f1f2f5"/>
+<rect x="1316" y="58" width="170" height="42" rx="5" fill="#a8cfff"/>
+<text x="1326.0" y="83.8" font-size="13.5" font-weight="700" fill="#1c2230">Close Project or Phase</text>
+<a href="/en/elements/DB/">
+<text x="1326.0" y="117.0" font-size="11.5" fill="#434c61">– Debriefing (DB)</text>
+</a>
+<rect y="316" width="132" height="166" rx="4" fill="#89ffd7"/>
+<text x="10.0" y="404.0" font-size="15.5" font-weight="700" fill="#1c2230">Scope</text>
+<rect x="350" y="316" width="488" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="358" y="324" width="232" height="42" rx="5" fill="#89ffd7"/>
+<text x="368.0" y="349.8" font-size="13.5" font-weight="700" fill="#1c2230">Plan Scope Management</text>
+<a href="/en/elements/RE/">
+<text x="368.0" y="383.0" font-size="11.5" fill="#434c61">– Requirements Engineering (RE)</text>
+</a>
+<rect x="598" y="324" width="232" height="42" rx="5" fill="#89ffd7"/>
+<text x="608.0" y="349.8" font-size="13.5" font-weight="700" fill="#1c2230">Elicit and Analyze Requirements</text>
+<a href="/en/elements/PRD/">
+<text x="608.0" y="383.0" font-size="11.5" fill="#434c61">– Product Requirements Document (PRD)</text>
+</a>
+<rect x="358" y="403" width="232" height="42" rx="5" fill="#89ffd7"/>
+<text x="368.0" y="428.8" font-size="13.5" font-weight="700" fill="#1c2230">Define Scope</text>
+<a href="/en/elements/SST/">
+<text x="368.0" y="462.0" font-size="11.5" fill="#434c61">– Scope Statement (SST)</text>
+</a>
+<rect x="598" y="403" width="232" height="42" rx="5" fill="#89ffd7"/>
+<text x="608.0" y="428.8" font-size="13.5" font-weight="700" fill="#1c2230">Develop Scope Structure</text>
+<a href="/en/elements/WBS/">
+<text x="608.0" y="462.0" font-size="11.5" fill="#434c61">– Work Breakdown Structure (WBS)</text>
+</a>
+<rect x="1071" y="316" width="231" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="1079" y="324" width="215" height="42" rx="5" fill="#89ffd7"/>
+<text x="1089.0" y="349.8" font-size="13.5" font-weight="700" fill="#1c2230">Monitor and Control Scope</text>
+<a href="/en/elements/PAC/">
+<text x="1089.0" y="383.0" font-size="11.5" fill="#434c61">– Planned/Actual Comparison (PAC)</text>
+</a>
+<rect x="1079" y="403" width="215" height="42" rx="5" fill="#89ffd7"/>
+<text x="1089.0" y="428.8" font-size="13.5" font-weight="700" fill="#1c2230">Validate Scope</text>
+<a href="/en/elements/AP/">
+<text x="1089.0" y="462.0" font-size="11.5" fill="#434c61">– Acceptance Protocol (AP)</text>
+</a>
+<rect y="488" width="132" height="102" rx="4" fill="#f4f49f"/>
+<text x="10.0" y="544.0" font-size="15.5" font-weight="700" fill="#1c2230">Schedule</text>
+<rect x="350" y="488" width="488" height="102" rx="4" fill="#f1f2f5"/>
+<rect x="358" y="496" width="232" height="42" rx="5" fill="#f4f49f"/>
+<text x="368.0" y="521.8" font-size="13.5" font-weight="700" fill="#1c2230">Plan Schedule Management</text>
+<a href="/en/elements/RM/">
+<text x="368.0" y="555.0" font-size="11.5" fill="#434c61">– Roadmap (RM)</text>
+</a>
+<rect x="598" y="496" width="232" height="42" rx="5" fill="#f4f49f"/>
+<text x="608.0" y="521.8" font-size="13.5" font-weight="700" fill="#1c2230">Develop Schedule</text>
+<a href="/en/elements/PDM/">
+<text x="608.0" y="555.0" font-size="11.5" fill="#434c61">– Precedence Diagram Method (PDM)</text>
+</a>
+<a href="/en/elements/GC/">
+<text x="608.0" y="570.0" font-size="11.5" fill="#434c61">– Gantt Chart (GC)</text>
+</a>
+<rect x="1071" y="488" width="231" height="102" rx="4" fill="#f1f2f5"/>
+<rect x="1079" y="496" width="215" height="42" rx="5" fill="#f4f49f"/>
+<text x="1089.0" y="521.8" font-size="13.5" font-weight="700" fill="#1c2230">Monitor and Control Schedule</text>
+<a href="/en/elements/MTA/">
+<text x="1089.0" y="555.0" font-size="11.5" fill="#434c61">– Milestone-Trend-Analysis (MTA)</text>
+</a>
+<a href="/en/elements/BC/">
+<text x="1089.0" y="570.0" font-size="11.5" fill="#434c61">– Burn-Down Chart (BC)</text>
+</a>
+<rect y="596" width="132" height="166" rx="4" fill="#efba81"/>
+<text x="10.0" y="684.0" font-size="15.5" font-weight="700" fill="#1c2230">Finance</text>
+<rect x="350" y="596" width="488" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="358" y="604" width="232" height="42" rx="5" fill="#efba81"/>
+<text x="368.0" y="629.8" font-size="13.5" font-weight="700" fill="#1c2230">Plan Financial Management</text>
+<a href="/en/elements/CBA/">
+<text x="368.0" y="663.0" font-size="11.5" fill="#434c61">– Cost–Benefit Analysis (CBA)</text>
+</a>
+<rect x="598" y="604" width="232" height="42" rx="5" fill="#efba81"/>
+<text x="608.0" y="629.8" font-size="13.5" font-weight="700" fill="#1c2230">Estimate Costs</text>
+<a href="/en/elements/FP/">
+<text x="608.0" y="663.0" font-size="11.5" fill="#434c61">– Function Point (FP)</text>
+</a>
+<rect x="358" y="683" width="232" height="42" rx="5" fill="#efba81"/>
+<text x="368.0" y="708.8" font-size="13.5" font-weight="700" fill="#1c2230">Develop Budget</text>
+<a href="/en/elements/WBS/">
+<text x="368.0" y="742.0" font-size="11.5" fill="#434c61">– Work Breakdown Structure (WBS)</text>
+</a>
+<rect x="1071" y="596" width="231" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="1079" y="604" width="215" height="42" rx="5" fill="#efba81"/>
+<text x="1089.0" y="629.8" font-size="13.5" font-weight="700" fill="#1c2230">Monitor and Control Finances</text>
+<a href="/en/elements/CTA/">
+<text x="1089.0" y="663.0" font-size="11.5" fill="#434c61">– Cost-Trend-Analysis (CTA)</text>
+</a>
+<a href="/en/elements/EVA/">
+<text x="1089.0" y="678.0" font-size="11.5" fill="#434c61">– Earned Value Analysis (EVA)</text>
+</a>
+<rect y="768" width="132" height="166" rx="4" fill="#f58e97"/>
+<text x="10.0" y="856.0" font-size="15.5" font-weight="700" fill="#1c2230">Stakeholders</text>
+<rect x="138" y="768" width="206" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="146" y="776" width="190" height="42" rx="5" fill="#f58e97"/>
+<text x="156.0" y="801.8" font-size="13.5" font-weight="700" fill="#1c2230">Identify Stakeholders</text>
+<a href="/en/elements/STA/">
+<text x="156.0" y="835.0" font-size="11.5" fill="#434c61">– Stakeholder Analysis (STA)</text>
+</a>
+<a href="/en/elements/STR/">
+<text x="156.0" y="850.0" font-size="11.5" fill="#434c61">– Stakeholder Register (STR)</text>
+</a>
+<rect x="350" y="768" width="488" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="358" y="776" width="232" height="42" rx="5" fill="#f58e97"/>
+<text x="368.0" y="801.8" font-size="13.5" font-weight="700" fill="#1c2230">Plan Stakeholder Engagement</text>
+<a href="/en/elements/STD/">
+<text x="368.0" y="835.0" font-size="11.5" fill="#434c61">– Stakeholder Diagram (STD)</text>
+</a>
+<rect x="598" y="776" width="232" height="42" rx="5" fill="#f58e97"/>
+<text x="608.0" y="793.8" font-size="13.5" font-weight="700" fill="#1c2230">Plan Communications</text>
+<text x="608.0" y="809.8" font-size="13.5" font-weight="700" fill="#1c2230">Management</text>
+<a href="/en/elements/CP/">
+<text x="608.0" y="835.0" font-size="11.5" fill="#434c61">– Communication Plan (CP)</text>
+</a>
+<rect x="844" y="768" width="221" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="852" y="776" width="205" height="42" rx="5" fill="#f58e97"/>
+<text x="862.0" y="793.8" font-size="13.5" font-weight="700" fill="#1c2230">Manage Stakeholder</text>
+<text x="862.0" y="809.8" font-size="13.5" font-weight="700" fill="#1c2230">Engagement</text>
+<a href="/en/elements/IN/">
+<text x="862.0" y="835.0" font-size="11.5" fill="#434c61">– Interview (IN)</text>
+</a>
+<rect x="852" y="855" width="205" height="42" rx="5" fill="#f58e97"/>
+<text x="862.0" y="880.8" font-size="13.5" font-weight="700" fill="#1c2230">Manage Communications</text>
+<a href="/en/elements/ST/">
+<text x="862.0" y="914.0" font-size="11.5" fill="#434c61">– Storytelling (ST)</text>
+</a>
+<rect x="1071" y="768" width="231" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="1079" y="776" width="215" height="42" rx="5" fill="#f58e97"/>
+<text x="1089.0" y="793.8" font-size="13.5" font-weight="700" fill="#1c2230">Monitor Stakeholder</text>
+<text x="1089.0" y="809.8" font-size="13.5" font-weight="700" fill="#1c2230">Engagement</text>
+<a href="/en/elements/SU/">
+<text x="1089.0" y="835.0" font-size="11.5" fill="#434c61">– Survey (SU)</text>
+</a>
+<rect x="1079" y="855" width="215" height="42" rx="5" fill="#f58e97"/>
+<text x="1089.0" y="880.8" font-size="13.5" font-weight="700" fill="#1c2230">Monitor Communications</text>
+<a href="/en/elements/FB/">
+<text x="1089.0" y="914.0" font-size="11.5" fill="#434c61">– Feedback (FB)</text>
+</a>
+<rect y="940" width="132" height="181" rx="4" fill="#b39df7"/>
+<text x="10.0" y="1035.5" font-size="15.5" font-weight="700" fill="#1c2230">Resources</text>
+<rect x="350" y="940" width="488" height="181" rx="4" fill="#f1f2f5"/>
+<rect x="358" y="948" width="232" height="42" rx="5" fill="#b39df7"/>
+<text x="368.0" y="973.8" font-size="13.5" font-weight="700" fill="#1c2230">Plan Resource Management</text>
+<a href="/en/elements/RA/">
+<text x="368.0" y="1007.0" font-size="11.5" fill="#434c61">– RACI-Matrix (RA)</text>
+</a>
+<rect x="598" y="948" width="232" height="42" rx="5" fill="#b39df7"/>
+<text x="608.0" y="973.8" font-size="13.5" font-weight="700" fill="#1c2230">Estimate Resources</text>
+<a href="/en/elements/PP/">
+<text x="608.0" y="1007.0" font-size="11.5" fill="#434c61">– Planning Poker (PP)</text>
+</a>
+<rect x="844" y="940" width="221" height="181" rx="4" fill="#f1f2f5"/>
+<rect x="852" y="948" width="205" height="42" rx="5" fill="#b39df7"/>
+<text x="862.0" y="973.8" font-size="13.5" font-weight="700" fill="#1c2230">Acquire Resources</text>
+<a href="/en/elements/RCN/">
+<text x="862.0" y="1007.0" font-size="11.5" fill="#434c61">– Role Model Canvas (RCN)</text>
+</a>
+<rect x="852" y="1027" width="205" height="42" rx="5" fill="#b39df7"/>
+<text x="862.0" y="1052.8" font-size="13.5" font-weight="700" fill="#1c2230">Lead the Team</text>
+<a href="/en/elements/GD/">
+<text x="862.0" y="1086.0" font-size="11.5" fill="#434c61">– Group Development (GD)</text>
+</a>
+<a href="/en/elements/DP/">
+<text x="862.0" y="1101.0" font-size="11.5" fill="#434c61">– Delegation Poker (DP)</text>
+</a>
+<rect x="1071" y="940" width="231" height="181" rx="4" fill="#f1f2f5"/>
+<rect x="1079" y="948" width="215" height="42" rx="5" fill="#b39df7"/>
+<text x="1089.0" y="965.8" font-size="13.5" font-weight="700" fill="#1c2230">Monitor and Control</text>
+<text x="1089.0" y="981.8" font-size="13.5" font-weight="700" fill="#1c2230">Resourcing</text>
+<a href="/en/elements/KA/">
+<text x="1089.0" y="1007.0" font-size="11.5" fill="#434c61">– Kanban (KA)</text>
+</a>
+<a href="/en/elements/3W/">
+<text x="1089.0" y="1022.0" font-size="11.5" fill="#434c61">– Who will do what by when (3W)</text>
+</a>
+<rect y="1127" width="132" height="166" rx="4" fill="#c1e5ff"/>
+<text x="10.0" y="1215.0" font-size="15.5" font-weight="700" fill="#1c2230">Risk</text>
+<rect x="350" y="1127" width="488" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="358" y="1135" width="232" height="42" rx="5" fill="#c1e5ff"/>
+<text x="368.0" y="1160.8" font-size="13.5" font-weight="700" fill="#1c2230">Plan Risk Management</text>
+<a href="/en/elements/RIM/">
+<text x="368.0" y="1194.0" font-size="11.5" fill="#434c61">– Risk Matrix (RIM)</text>
+</a>
+<rect x="598" y="1135" width="232" height="42" rx="5" fill="#c1e5ff"/>
+<text x="608.0" y="1160.8" font-size="13.5" font-weight="700" fill="#1c2230">Identify Risks</text>
+<a href="/en/elements/RIR/">
+<text x="608.0" y="1194.0" font-size="11.5" fill="#434c61">– Risk Register (RIR)</text>
+</a>
+<rect x="358" y="1214" width="232" height="42" rx="5" fill="#c1e5ff"/>
+<text x="368.0" y="1239.8" font-size="13.5" font-weight="700" fill="#1c2230">Perform Risk Analysis</text>
+<a href="/en/elements/FM/">
+<text x="368.0" y="1273.0" font-size="11.5" fill="#434c61">– FMEA (FM)</text>
+</a>
+<rect x="598" y="1214" width="232" height="42" rx="5" fill="#c1e5ff"/>
+<text x="608.0" y="1239.8" font-size="13.5" font-weight="700" fill="#1c2230">Plan Risk Responses</text>
+<a href="/en/elements/SP/">
+<text x="608.0" y="1273.0" font-size="11.5" fill="#434c61">– Scenario Planning (SP)</text>
+</a>
+<rect x="844" y="1127" width="221" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="852" y="1135" width="205" height="42" rx="5" fill="#c1e5ff"/>
+<text x="862.0" y="1160.8" font-size="13.5" font-weight="700" fill="#1c2230">Implement Risk Responses</text>
+<a href="/en/elements/AI/">
+<text x="862.0" y="1194.0" font-size="11.5" fill="#434c61">– Action Items (AI)</text>
+</a>
+<rect x="1071" y="1127" width="231" height="166" rx="4" fill="#f1f2f5"/>
+<rect x="1079" y="1135" width="215" height="42" rx="5" fill="#c1e5ff"/>
+<text x="1089.0" y="1160.8" font-size="13.5" font-weight="700" fill="#1c2230">Monitor Risks</text>
+<a href="/en/elements/RIR/">
+<text x="1089.0" y="1194.0" font-size="11.5" fill="#434c61">– Risk Register (RIR)</text>
+</a>
+</svg>

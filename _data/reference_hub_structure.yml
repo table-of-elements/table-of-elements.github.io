@@ -1,0 +1,8 @@
+# Standardaufbau aller Referenzseiten (Hub-Übersicht und Abschnittsnavigation der Detailseiten)
+- { id: definition, color: '#c1e5ff', title_de: Definition, title_en: Definition, text_de: 'Was ist es, und wofür ist es da?', text_en: 'What is it and what is it for?' }
+- { id: overview, color: '#89ffd7', title_de: Überblick, title_en: Overview, text_de: Das Wichtigste auf einen Blick, text_en: The essentials at a glance }
+- { id: core-concepts, color: '#f4f49f', title_de: Kernkonzepte, title_en: Core Concepts, text_de: Zentrale Begriffe und Ideen, text_en: Key terms and ideas }
+- { id: structure, color: '#efba81', title_de: Struktur, title_en: Structure, text_de: Wie die Referenz aufgebaut ist, text_en: How the reference is organized }
+- { id: detailed-elements, color: '#f58e97', title_de: Elemente im Detail, title_en: Detailed Elements, text_de: Die einzelnen Bausteine, text_en: The individual building blocks }
+- { id: strengths-weaknesses, color: '#b3adf7', title_de: Stärken & Schwächen, title_en: Strengths & Weaknesses, text_de: Nutzen und Grenzen, text_en: Benefits and limitations }
+- { id: sources-version, color: '#a8cfff', title_de: Quellen & Version, title_en: Sources & Version, text_de: Grundlage und Stand, text_en: References and status }

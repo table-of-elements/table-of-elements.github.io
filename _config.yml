@@ -29,6 +29,12 @@ navigation:
   - title: Methoden
     url: /de/methoden/
     lang: de
+  - title: Hub
+    url: /en/reference-hub/
+    lang: en
+  - title: Hub
+    url: /de/reference-hub/
+    lang: de
   - title: Downloads
     url: /en/downloads/
     lang: en

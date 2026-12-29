@@ -75,6 +75,20 @@ permalink: /de/
     </div>
   </div>
 
+  <h2 class="mt-5">Neu: der Reference Hub</h2>
+  <div class="card hoverable mt-3">
+    <div class="card-body d-flex flex-wrap align-items-center toe-gap-24">
+      <div class="toe-hub-strip" aria-hidden="true">
+        {% for d in site.data.reference_hub %}<span style="background:{{ d.color }}">{{ d.id }}</span>{% endfor %}
+      </div>
+      <div class="toe-flex-1">
+        <h3 class="mt-0">Überblick über 88 Standards und Frameworks verschiedener Herausgeber</h3>
+        <p>Von PMBOK und ITIL bis ISO 27000, DSGVO und EU AI Act: Orientierung und Anknüpfungspunkte zu den Regelwerken rund um deine Projekte, vor allem für Schulungszwecke.</p>
+        <a class="btn btn-primary" href="{{ '/de/reference-hub/' | relative_url }}">Zum Reference Hub</a>
+      </div>
+    </div>
+  </div>
+
   <h2 class="mt-5" id="fundament">Das Fundament: Buch &amp; App</h2>
   <div class="row row-cols-1 row-cols-md-2 mt-3">
     <div class="col mb-4">

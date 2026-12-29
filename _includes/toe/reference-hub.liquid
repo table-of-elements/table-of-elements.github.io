@@ -1,0 +1,53 @@
+{% comment %}
+  Übersicht des Reference Hub (DE und EN). Inhalte stehen in _data/reference_hub.yml.
+  Kacheln mit url sind anklickbar, alle anderen grau.
+{% endcomment %}
+{% assign hub_lang = page.lang | default: site.lang %}
+{% assign hub_title = 'title_' | append: hub_lang %}
+{% assign hub_text = 'text_' | append: hub_lang %}
+{% assign hub_sub = 'sub_' | append: hub_lang %}
+{% if hub_lang == 'de' %}
+  {% assign hub_l_refs = 'Referenzen' %}
+  {% assign hub_l_draft = 'Entwurf' %}
+{% else %}
+  {% assign hub_l_refs = 'references' %}
+  {% assign hub_l_draft = 'Draft' %}
+{% endif %}
+
+{% for d in site.data.reference_hub %}
+  {% assign hub_count = 0 %}
+  {% for g in d.groups %}
+    {% assign hub_count = hub_count | plus: g.items.size %}
+  {% endfor %}
+  <section class="toe-hub-domain" id="domain-{{ d.id }}" style="--toe-hub-color:{{ d.color }}">
+    <div class="toe-hub-head">
+      <span class="toe-hub-num">{{ d.id }}</span>
+      <div>
+        <h2>{{ d[hub_title] | escape }}</h2>
+        <p>{{ d[hub_text] }} <span class="toe-hub-count">{{ hub_count }} {{ hub_l_refs }}</span>{% if d.draft %} <span class="toe-hub-draft">{{ hub_l_draft }}</span>{% endif %}</p>
+      </div>
+    </div>
+    {% for g in d.groups %}
+      <div class="toe-hub-group">
+        {% if g[hub_title] %}<h3>{{ g[hub_title] | escape }}</h3>{% endif %}
+        <ul class="toe-hub-grid">
+          {% for r in g.items %}
+            <li>
+              {% if r.url %}
+                <a class="toe-hub-ref" href="{{ r.url | relative_url }}" hreflang="en">
+                  <strong>{{ r.title | escape }}</strong>
+                  {% if r[hub_sub] %}<span>{{ r[hub_sub] | escape }}</span>{% endif %}
+                </a>
+              {% else %}
+                <div class="toe-hub-ref toe-hub-ref-open">
+                  <strong>{{ r.title | escape }}</strong>
+                  {% if r[hub_sub] %}<span>{{ r[hub_sub] | escape }}</span>{% endif %}
+                </div>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  </section>
+{% endfor %}
