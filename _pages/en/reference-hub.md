@@ -4,7 +4,7 @@ lang: en
 layout: default
 permalink: /en/reference-hub/
 title: Reference Hub
-description: "Reference Hub: an overview of 88 standards, frameworks and regulations from different publishers – with pointers to the originals, mainly for training purposes."
+description: "Reference Hub: an overview of 88 standards, frameworks and regulations from different publishers – editorial summaries with pointers to the originals."
 ---
 
 # Reference Hub
@@ -18,7 +18,8 @@ description: "Reference Hub: an overview of 88 standards, frameworks and regulat
 <div class="toe-hub-key">
 <p><strong>An overview, not a substitute:</strong> Our pages summarize the standards and show points of connection to them. They do not replace the originals. The publisher’s current edition is always authoritative.</p>
 <p><strong>Not our standards:</strong> The standards, frameworks and regulations come from their respective publishers and authors, for example PMI, IPMA, PeopleCert or ISO. Table of Elements is neither their author nor their publisher. Only the overviews and the Table of PM Elements are our own work.</p>
-<p><strong>Mainly for training purposes:</strong> The content supports learning and training. If you want to prepare for an exam, it cannot replace the original. The Reference Hub does not claim to be complete in every detail. Instead, it serves as an overview and provides cross-references between the different standards.</p>
+<p><strong>Editorial information:</strong> We summarize the standards editorially and put them into context. If you want to prepare for an exam, it cannot replace the original. The Reference Hub does not claim to be complete in every detail. Instead, it serves as an overview and provides cross-references between the different standards.</p>
+<p><strong>Rights holders:</strong> Do you hold rights to one of the works and want to clarify something? Write to us at <a href="mailto:info@table-of-elements.io?subject=Reference%20Hub">info@table-of-elements.io</a>. We review such messages promptly and adjust content where needed.</p>
 </div>
 
 ## How our overviews are structured

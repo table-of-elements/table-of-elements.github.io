@@ -83,7 +83,7 @@ permalink: /en/
       </div>
       <div class="toe-flex-1">
         <h3 class="mt-0">An overview of 88 standards and frameworks from different publishers</h3>
-        <p>From PMBOK and ITIL to ISO 27000, GDPR and the EU AI Act: orientation and points of connection to the standards and regulations around your projects, mainly for training purposes.</p>
+        <p>From PMBOK and ITIL to ISO 27000, GDPR and the EU AI Act: orientation and points of connection to the standards and regulations around your projects, in editorial summaries.</p>
         <a class="btn btn-primary" href="{{ '/en/reference-hub/' | relative_url }}">Open the Reference Hub</a>
       </div>
     </div>

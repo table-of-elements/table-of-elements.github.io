@@ -1,0 +1,192 @@
+# Querverweise zwischen den Referenzen des Hub ("Go deeper").
+# ref = title aus reference_hub.yml, why = Thema, um das es geht. Eigene redaktionelle Auswahl, keine Gleichsetzung.
+# Angezeigt über _includes/toe/go-deeper.liquid; sobald eine Referenz eine eigene Seite hat, wird sie automatisch zum Link.
+itil:
+  - refs:
+      - { ref: "BABOK", why: "business analysis" }
+      - { ref: "BIZBOK", why: "business architecture" }
+      - { ref: "ISO 21500", why: "portfolio management (ISO 21504)" }
+  - refs:
+      - { ref: "TOGAF", why: "enterprise architecture" }
+      - { ref: "ISO/IEC/IEEE 12207", why: "software lifecycle" }
+      - { ref: "PMBOK Guide", why: "project management" }
+      - { ref: "PRINCE2", why: "project management" }
+  - refs:
+      - { ref: "DevOps / DevSecOps", why: "frequent, automated changes" }
+      - { ref: "DORA Metrics", why: "delivery performance" }
+      - { ref: "CIS Controls 8.1", why: "secure configuration" }
+  - refs:
+      - { ref: "SRE", why: "monitoring and incident practice" }
+      - { ref: "NIST SP 800", why: "security incidents (SP 800-61)" }
+      - { ref: "NIS2", why: "incident reporting duties" }
+  - refs:
+      - { ref: "ISO 22301", why: "business continuity" }
+      - { ref: "ISO/IEC 27000", why: "information security" }
+      - { ref: "ISO 31000", why: "risk management" }
+      - { ref: "NIST CSF 2.0", why: "cybersecurity outcomes" }
+      - { ref: "DORA", why: "digital resilience in finance" }
+  - refs:
+      - { ref: "SIAM", why: "several suppliers" }
+      - { ref: "CIS Controls 8.1", why: "asset inventory" }
+  - refs:
+      - { ref: "ISO 9000 / 9001", why: "quality management" }
+      - { ref: "Kaizen", why: "small steps, everyone involved" }
+      - { ref: "Six Sigma", why: "data-based improvement" }
+      - { ref: "CMMI 3.0", why: "process maturity" }
+
+iso-iec-38500:
+  - refs:
+      - { ref: "BIZBOK", why: "from strategy to business architecture" }
+      - { ref: "TOGAF", why: "enterprise architecture" }
+  - refs:
+      - { ref: "COBIT 7", why: "governance system for IT" }
+      - { ref: "Three Lines Model", why: "roles in governance and assurance" }
+      - { ref: "ISO 21500", why: "governance of projects (ISO 21505)" }
+  - refs:
+      - { ref: "ISO 31000", why: "risk management" }
+      - { ref: "COSO ERM", why: "risk, strategy and performance" }
+      - { ref: "FAIR", why: "risk in numbers" }
+      - { ref: "ISO/IEC 42001", why: "AI management system" }
+  - refs:
+      - { ref: "ISO 26000", why: "social responsibility" }
+      - { ref: "CSRD / ESRS", why: "sustainability reporting" }
+      - { ref: "DSGVO / GDPR", why: "personal data" }
+
+cobit-7:
+  - label: "Evaluate, Direct and Monitor (EDM)"
+    refs:
+      - { ref: "ISO/IEC 38500:2024", why: "governance principles" }
+      - { ref: "Three Lines Model", why: "roles in governance and assurance" }
+  - label: "Align, Plan and Organize (APO)"
+    refs:
+      - { ref: "TOGAF", why: "enterprise architecture" }
+      - { ref: "ISO 31000", why: "risk management" }
+      - { ref: "SIAM", why: "several suppliers" }
+      - { ref: "ISO 9000 / 9001", why: "quality management" }
+      - { ref: "ISO/IEC 27000", why: "information security" }
+  - label: "Build, Acquire and Implement (BAI)"
+    refs:
+      - { ref: "BABOK", why: "requirements" }
+      - { ref: "PMBOK Guide", why: "project management" }
+      - { ref: "PRINCE2", why: "project management" }
+      - { ref: "ISO/IEC/IEEE 12207", why: "software lifecycle" }
+      - { ref: "ITIL", why: "change and release" }
+  - label: "Deliver, Service and Support (DSS)"
+    refs:
+      - { ref: "ITIL", why: "incidents, requests, problems" }
+      - { ref: "ISO/IEC 20000", why: "service management system" }
+      - { ref: "ISO 22301", why: "business continuity" }
+      - { ref: "NIST CSF 2.0", why: "cybersecurity outcomes" }
+  - label: "Monitor, Evaluate and Assess (MEA)"
+    refs:
+      - { ref: "ISO 37301", why: "compliance management" }
+      - { ref: "ISO 19011", why: "auditing management systems" }
+
+iso-iec-20000:
+  - label: "4 Context"
+    refs:
+      - { ref: "ISO Harmonized Structure", why: "shared clause structure" }
+      - { ref: "IMS", why: "one system for several standards" }
+  - label: "5 Leadership"
+    refs:
+      - { ref: "ISO/IEC 38500:2024", why: "governance principles" }
+      - { ref: "COBIT 7", why: "governance system for IT" }
+  - label: "6 Planning"
+    refs:
+      - { ref: "ISO 31000", why: "risk management" }
+      - { ref: "IEC 31010", why: "risk assessment techniques" }
+  - label: "7 Support"
+    refs:
+      - { ref: "IMS", why: "shared resources and documents" }
+  - label: "8 Operation"
+    refs:
+      - { ref: "ITIL", why: "practices in depth" }
+      - { ref: "FitSM", why: "lighter process model" }
+      - { ref: "SIAM", why: "several suppliers" }
+      - { ref: "ISO 22301", why: "business continuity" }
+      - { ref: "ISO/IEC 27000", why: "information security" }
+  - label: "9 Performance evaluation"
+    refs:
+      - { ref: "ISO 19011", why: "auditing management systems" }
+  - label: "10 Improvement"
+    refs:
+      - { ref: "ISO 9000 / 9001", why: "quality management" }
+      - { ref: "Kaizen", why: "small steps, everyone involved" }
+
+fitsm:
+  - label: "PR1–PR3 Portfolio, service level, reporting"
+    refs:
+      - { ref: "ITIL", why: "practices in depth" }
+      - { ref: "ISO/IEC 20000", why: "auditable requirements" }
+  - label: "PR4–PR6 Continuity, capacity, security"
+    refs:
+      - { ref: "ISO 22301", why: "business continuity" }
+      - { ref: "SRE", why: "reliability and capacity" }
+      - { ref: "ISO/IEC 27000", why: "information security" }
+      - { ref: "NIST CSF 2.0", why: "cybersecurity outcomes" }
+  - label: "PR7–PR8 Customers and suppliers"
+    refs:
+      - { ref: "ISO 9000 / 9001", why: "customer focus" }
+      - { ref: "SIAM", why: "several suppliers" }
+  - label: "PR9–PR10 Incidents, requests, problems"
+    refs:
+      - { ref: "ITIL", why: "practices in depth" }
+      - { ref: "SRE", why: "monitoring and incident practice" }
+      - { ref: "NIST SP 800", why: "security incidents (SP 800-61)" }
+  - label: "PR11–PR13 Configuration, change, release"
+    refs:
+      - { ref: "DevOps / DevSecOps", why: "frequent, automated changes" }
+      - { ref: "CIS Controls 8.1", why: "secure configuration" }
+      - { ref: "DORA Metrics", why: "delivery performance" }
+  - label: "PR14 Continual improvement"
+    refs:
+      - { ref: "Kaizen", why: "small steps, everyone involved" }
+      - { ref: "CMMI 3.0", why: "process maturity" }
+
+siam:
+  - label: "Discovery and strategy"
+    refs:
+      - { ref: "ISO/IEC 38500:2024", why: "governance principles" }
+      - { ref: "COBIT 7", why: "governance system for IT" }
+      - { ref: "TOGAF", why: "enterprise architecture" }
+  - label: "Plan and build"
+    refs:
+      - { ref: "ITIL", why: "practices across providers" }
+      - { ref: "ISO/IEC 20000", why: "auditable requirements" }
+      - { ref: "NIS2", why: "supply chain security" }
+      - { ref: "DORA", why: "ICT third-party risk in finance" }
+  - label: "Implement"
+    refs:
+      - { ref: "PMBOK Guide", why: "project management" }
+      - { ref: "PRINCE2", why: "project management" }
+  - label: "Run and improve"
+    refs:
+      - { ref: "FitSM", why: "federated service management" }
+      - { ref: "Lean Management", why: "less friction between teams" }
+      - { ref: "Kaizen", why: "small steps, everyone involved" }
+
+verism:
+  - label: "Governance"
+    refs:
+      - { ref: "ISO/IEC 38500:2024", why: "governance principles" }
+      - { ref: "COBIT 7", why: "governance system for IT" }
+  - label: "Service-management principles"
+    refs:
+      - { ref: "ISO/IEC 27000", why: "information security" }
+      - { ref: "ISO 31000", why: "risk management" }
+      - { ref: "ISO 9000 / 9001", why: "quality management" }
+  - label: "Management Mesh"
+    refs:
+      - { ref: "ITIL", why: "management practices" }
+      - { ref: "Agile", why: "iterative delivery" }
+      - { ref: "DevOps / DevSecOps", why: "development and operations" }
+      - { ref: "Lean Management", why: "flow and value" }
+      - { ref: "SIAM", why: "several suppliers" }
+  - label: "Define and Produce"
+    refs:
+      - { ref: "BABOK", why: "needs and requirements" }
+      - { ref: "ISO/IEC/IEEE 12207", why: "software lifecycle" }
+  - label: "Provide and Respond"
+    refs:
+      - { ref: "FitSM", why: "process model" }
+      - { ref: "SRE", why: "reliable operation" }

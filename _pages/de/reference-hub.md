@@ -4,7 +4,7 @@ lang: de
 layout: default
 permalink: /de/reference-hub/
 title: Reference Hub
-description: "Reference Hub: Überblick über 88 Standards, Frameworks und Regelwerke verschiedener Herausgeber – mit Anknüpfungspunkten zu den Originalen, vor allem für Schulungszwecke."
+description: "Reference Hub: Überblick über 88 Standards, Frameworks und Regelwerke verschiedener Herausgeber – redaktionell zusammengefasst, mit Anknüpfungspunkten zu den Originalen."
 ---
 
 # Reference Hub
@@ -18,7 +18,8 @@ description: "Reference Hub: Überblick über 88 Standards, Frameworks und Regel
 <div class="toe-hub-key">
 <p><strong>Ein Überblick, kein Ersatz:</strong> Unsere Seiten fassen zusammen und zeigen Anknüpfungspunkte zu den Standards. Sie ersetzen die Originale nicht. Verbindlich ist immer die gültige Ausgabe des Herausgebers.</p>
 <p><strong>Nicht unsere Standards:</strong> Die Standards, Frameworks und Vorschriften stammen von ihren jeweiligen Herausgebern und Autoren, zum Beispiel PMI, IPMA, PeopleCert oder ISO. Die Table of Elements ist weder ihr Autor noch ihr Herausgeber. Von uns sind nur die Übersichten und die Table of PM Elements.</p>
-<p><strong>Vor allem für Schulungszwecke:</strong> Die Inhalte helfen beim Lernen und in Schulungen. Wenn du dich auf eine Prüfung vorbereiten willst, können sie das Original nicht ersetzen. Der Reference Hub erhebt keinen Anspruch auf Vollständigkeit in allen Details. Er dient vielmehr der Übersicht und den Cross-Referenzen zwischen den verschiedenen Standards.</p>
+<p><strong>Redaktionelles Informationsangebot:</strong> Wir fassen die Standards redaktionell zusammen und ordnen sie ein. Wenn du dich auf eine Prüfung vorbereiten willst, können sie das Original nicht ersetzen. Der Reference Hub erhebt keinen Anspruch auf Vollständigkeit in allen Details. Er dient vielmehr der Übersicht und den Cross-Referenzen zwischen den verschiedenen Standards.</p>
+<p><strong>Hinweise zu Rechten:</strong> Du hast Rechte an einem der Werke und möchtest etwas klären? Schreib uns an <a href="mailto:info@table-of-elements.io?subject=Reference%20Hub">info@table-of-elements.io</a>. Wir prüfen Hinweise zeitnah und passen Inhalte bei Bedarf an.</p>
 </div>
 
 ## So sind unsere Übersichten aufgebaut

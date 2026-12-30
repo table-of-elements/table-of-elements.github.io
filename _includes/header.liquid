@@ -31,6 +31,10 @@
             {% if nav.lang == lang %}
               <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
                 {% assign url = nav.url %}
+                {% if page.url contains '/reference-hub/' %}
+                  {% comment %} Sprachwechsel bleibt im Reference Hub {% endcomment %}
+                  {% if nav.url == '/de/' or nav.url == '/en/' %}{% assign url = nav.url | append: 'reference-hub/' %}{% endif %}
+                {% endif %}
                 <a class="nav-link" href="{{ url | relative_url }}">
                   {{- nav.title }}
                 </a>

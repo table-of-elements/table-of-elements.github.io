@@ -42,6 +42,7 @@
 <meta name="author" content="{{ author_name }}">
 
 {% if page.description %}
+  {% assign description = page.description %}
   <meta name="description" content="{{ page.description }}">
 {% else %}
   {% assign description = page.description %}
@@ -77,7 +78,7 @@
     <meta property="og:image" content="{{ og_image }}">
     <meta property="og:logo" content="{{ og_image }}">
   {% endif %}
-  <meta property="og:locale" content="{{ site.lang }}">
+  <meta property="og:locale" content="{% if page.lang == 'de' %}de_DE{% else %}en_US{% endif %}">
 
   <!-- Twitter card -->
   <meta name="twitter:card" content="summary">

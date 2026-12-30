@@ -350,9 +350,11 @@ a.toe-hub-ref:focus {
   h3 {
     font-size: 20px;
     margin: 32px 0 12px;
+    scroll-margin-top: 84px;
   }
 
-  h4 {
+  h4,
+  h3.toe-hub-sub {
     font-size: 16px;
     font-weight: 700;
     margin: 20px 0 10px;
@@ -543,7 +545,8 @@ a.toe-hub-ref:focus {
     overflow: hidden;
   }
 
-  h4 {
+  h4,
+  h3.toe-hub-sub {
     background: #e6e8ed;
     margin: 0 0 12px;
     padding: 9px 16px;
@@ -695,5 +698,283 @@ a.toe-hub-ref:focus {
 
   .navbar .navbar-brand img {
     margin-right: 12px !important;
+  }
+}
+
+// Sprunglink zum Inhalt: nur bei Tastaturfokus sichtbar
+.toe-skip {
+  background: #1c2230;
+  border-radius: 0 0 8px 0;
+  color: #fff;
+  left: 0;
+  padding: 12px 18px;
+  position: fixed;
+  top: -80px;
+  z-index: 2000;
+
+  &:focus {
+    color: #fff;
+    top: 0;
+  }
+}
+
+#toe-main:focus {
+  outline: 0;
+}
+
+// Practice Map nach sieben Fragen (ITIL-Seite), eigene Darstellung
+.toe-hub-content .toe-hub-pmap {
+  background: #fff;
+  border: 1px solid #cfd6e6;
+  border-radius: 8px;
+  margin: 0 0 16px;
+  overflow: hidden;
+
+  ol,
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  ol > li {
+    border-top: 3px solid #fff;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+  }
+
+  h4 {
+    align-items: center;
+    background: #1f6f8b;
+    color: #fff;
+    display: flex;
+    font-size: 16px;
+    gap: 12px;
+    line-height: 1.25;
+    margin: 0;
+    padding: 12px 14px;
+
+    span {
+      color: #fff;
+      font-size: 32px;
+      line-height: 1;
+      min-width: 20px;
+    }
+  }
+
+  ol ul {
+    background: #eef1f6;
+    display: grid;
+    gap: 6px;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 8px;
+  }
+
+  ul li {
+    align-items: center;
+    background: #c1e5ff;
+    border-radius: 4px;
+    color: #1c2230;
+    display: flex;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.25;
+    min-height: 44px;
+    padding: 6px 10px;
+  }
+
+  // Zweites Merkmal neben der Farbe: kräftiger Balken links
+  .toe-hub-pm-g {
+    background: #f8d9b4;
+    border-left: 6px solid #b0641c;
+  }
+
+  .toe-hub-pm-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 8px;
+
+    li {
+      font-weight: 400;
+      gap: 8px;
+      min-height: 0;
+    }
+  }
+
+  // Lebenszyklus als Pfeile, bewusst grau: Farbe steht nur für die Practice-Gruppen
+  .toe-hub-pm-life {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+
+    h4 {
+      background: #1c2230;
+    }
+
+    a {
+      color: #fff;
+    }
+
+    ul {
+      background: #eef1f6;
+      display: grid;
+      gap: 6px 0;
+      grid-template-columns: repeat(8, 1fr);
+      padding: 8px;
+    }
+
+    li {
+      background: #cfd6e6;
+      border-radius: 0;
+      clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%, 10px 50%);
+      font-size: 13px;
+      justify-content: center;
+      margin-right: -4px;
+      padding: 6px 10px 6px 14px;
+    }
+
+    li:first-child {
+      clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%);
+    }
+  }
+
+  // Variante ohne Pfeile, Spaltenzahl über --toe-hub-n
+  .toe-hub-pm-plain {
+    ul {
+      gap: 6px;
+      grid-template-columns: repeat(var(--toe-hub-n), minmax(0, 1fr));
+    }
+
+    li,
+    li:first-child {
+      border-radius: 4px;
+      clip-path: none;
+      font-size: 14px;
+      justify-content: flex-start;
+      margin-right: 0;
+      padding: 6px 10px;
+    }
+  }
+
+  ol + .toe-hub-pm-life {
+    border-top: 3px solid #fff;
+  }
+
+  @media (max-width: 991px) {
+    .toe-hub-pm-life:not(.toe-hub-pm-plain) ul {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 719px) {
+    .toe-hub-pm-life {
+      grid-template-columns: 1fr;
+
+      ul {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      li {
+        font-size: 12px;
+        overflow-wrap: normal;
+        padding: 6px 8px 6px 12px;
+      }
+    }
+
+    .toe-hub-pm-plain ul {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .toe-hub-pm-plain li,
+    .toe-hub-pm-plain li:first-child {
+      font-size: 13px;
+    }
+
+    ol > li {
+      grid-template-columns: 1fr;
+    }
+
+    ol ul {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    ul li {
+      font-size: 13px;
+      hyphens: auto;
+      overflow-wrap: anywhere;
+    }
+  }
+}
+
+// Querverweise "Go deeper": Farbbalken = Domäne im Hub, unterstrichen = eigene Seite vorhanden
+.toe-hub-content .toe-hub-pmap {
+  &:not(.toe-hub-pm-deep) ol > li > h4 {
+    grid-row: span 2;
+  }
+
+  .toe-hub-pm-more {
+    align-items: center;
+    background: #fff;
+    border-right: 1px solid #eef1f6;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 13px;
+    gap: 6px;
+    grid-column: 2;
+    line-height: 1.35;
+    margin: 0;
+    padding: 8px;
+
+    b {
+      color: #55607a;
+      margin-right: 2px;
+    }
+
+    a,
+    span {
+      background: #f3f4f8;
+      border-left: 5px solid var(--toe-hub-dot);
+      border-radius: 3px;
+      color: #4a5470;
+      padding: 4px 9px;
+    }
+
+    a {
+      color: #1c2230;
+
+      strong {
+        text-decoration: underline;
+      }
+
+      &:hover,
+      &:focus {
+        background: #e3e8f5;
+      }
+    }
+  }
+
+  &.toe-hub-pm-deep .toe-hub-pm-more {
+    background: #eef1f6;
+    font-size: 14px;
+    min-height: 56px;
+
+    a,
+    span {
+      background: #fff;
+    }
+  }
+
+  @media (max-width: 719px) {
+    &:not(.toe-hub-pm-deep) ol > li > h4 {
+      grid-row: auto;
+    }
+
+    .toe-hub-pm-more {
+      grid-column: 1;
+    }
+
+    .toe-hub-pm-more a {
+      padding: 7px 9px;
+    }
   }
 }
