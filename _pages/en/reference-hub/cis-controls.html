@@ -1,0 +1,120 @@
+---
+horizontal: true
+lang: en
+layout: hub-reference
+permalink: /en/reference-hub/cis-controls/
+domain: "03"
+title: "CIS Critical Security Controls v8.1"
+subtitle: "Prioritized safeguard framework · 18 Controls / 153 Safeguards · announced 25 June 2024"
+description: "CIS Controls v8.1: definition, clustering of the 18 controls, Implementation Groups, working elements and sources."
+---
+
+<h2 id="definition" style="background:#c1e5ff">1. Definition</h2>
+
+<h3 class="toe-hub-sub">What are the CIS Controls?</h3>
+
+<div class="toe-hub-key">
+<p>A prioritized list of practical measures against cyberattacks, published by the Center for Internet Security. It covers 18 topics, each with specific safeguards. Three levels, called Implementation Groups, show which safeguards to start with and which to add later.</p>
+<p>Independent editorial overview. The CIS Controls are published by the Center for Internet Security; this page does not replace them.</p>
+</div>
+
+<h2 id="overview" style="background:#89ffd7">2. Overview</h2>
+
+<h3>Editorial clustering of the 18 controls</h3>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/cis-controls-07a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/cis-controls-07a.svg" width="1195" height="259" loading="lazy" alt="Editorial clustering of the 18 controls: Asset and software visibility · Identity and configuration · Exposure and observation · Resilience and delivery ecosystem · Know what the organization needs to protect and manage. · Account, access and secure-configuration arrangements. · Manage weaknesses, records and defensive observation. · Recovery, personnel, suppliers, applications, response and testing."></a>
+</figure>
+
+<p><strong>Control = broad topic · Safeguard = individual implementable measure · Evidence of operation ≠ deployed product.</strong></p>
+
+<p class="toe-hub-small">Editorial clustering – not renamed official controls. Use the official v8.1 list for control titles and safeguard IDs [cislist].</p>
+
+<h2 id="core-concepts" style="background:#f4f49f">3. Core Concepts</h2>
+
+<ul class="toe-hub-cards">
+<li style="--toe-hub-dot:#a8cfff"><strong>Control and safeguard</strong><br>Distinguish the broad control topic from the individual implementable safeguard.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>Implementation Groups</strong><br>Three cumulative prioritization groupings based on risk and resources; confirm the actual v8.1 safeguard assignments before claiming coverage.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong>Evidence of operation</strong><br>A deployed product is not proof that a safeguard works across the relevant asset population.</li>
+</ul>
+
+<h2 id="structure" style="background:#efba81">4. Structure</h2>
+
+<h3>Implementation Groups (cumulative)</h3>
+
+<figure class="toe-hub-fig" style="max-width:681px">
+<a href="/assets/img/hub/cis-controls-06a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/cis-controls-06a.svg" width="681" height="303" loading="lazy" alt="Implementation Groups (cumulative): IG3 · adds to IG1 + IG2 · IG2 · adds to IG1 · IG1 · starting set"></a>
+</figure>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong>Basis</strong> groupings by risk and available resources.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>153 Safeguards</strong> confirmed by the official IG resource.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong>Boundary</strong> an IG is a prioritization aid – not proof that all important risks are covered.</li>
+</ul>
+
+<p class="toe-hub-small">Confirm the actual v8.1 safeguard assignments before claiming coverage; selecting IG1 does not show that higher-risk obligations are met.</p>
+
+<h2 id="detailed-elements" style="background:#f58e97">5. Detailed Elements</h2>
+
+<h3>Working elements</h3>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">Working element</th><th scope="col">Decision and evidence to establish</th></tr></thead>
+<tbody>
+<tr><th scope="row">Starting inventory</th><td data-label="Decision and evidence to establish">Define the denominator for implementation claims; unexplained unknown assets invalidate a percentage.</td></tr>
+<tr><th scope="row">Safeguard selection</th><td data-label="Decision and evidence to establish">Exact v8.1 identifier, local scope and risk justification.</td></tr>
+<tr><th scope="row">Ownership</th><td data-label="Decision and evidence to establish">Connect central security policy with teams operating devices, applications and identity systems.</td></tr>
+<tr><th scope="row">Verification</th><td data-label="Decision and evidence to establish">Which observable result demonstrates the safeguard; how are exceptions handled?</td></tr>
+<tr><th scope="row">Improvement sequencing</th><td data-label="Decision and evidence to establish">A few reliable capabilities before expanding nominal coverage.</td></tr>
+</tbody></table></div>
+
+<p class="toe-hub-small">Records: safeguard backlog · operational evidence · exception review.</p>
+
+<h3>Related frameworks</h3>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong><a href="/en/reference-hub/nist-csf/">NIST CSF</a></strong> outcome communication.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong><a href="/en/reference-hub/iso-iec-27000/">ISO/IEC 27001</a></strong> ISMS requirements.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong><a href="/en/reference-hub/mitre-attack/">MITRE ATT&amp;CK</a></strong> which threats a safeguard needs to address – tests establish effectiveness.</li>
+<li style="--toe-hub-dot:#efba81"><strong><a href="/en/reference-hub/csa-ccm/">CSA CCM v4.1</a></strong> official cloud cross-reference (November 2026 mapping).</li>
+</ul>
+
+<h3>Go deeper: other standards by cluster</h3>
+
+{% include toe/go-deeper.liquid slug="cis-controls" %}
+
+<p class="toe-hub-small">Underlined references have their own page in the Hub; the others will follow. The colour bar shows the Hub domain. The selection is our own editorial work: it shows where a topic continues, not that the standards are equivalent.</p>
+
+<h2 id="strengths-weaknesses" style="background:#b3adf7">6. Strengths &amp; Weaknesses</h2>
+
+<div class="toe-hub-cols">
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Strengths</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#89ffd7">Turns broad intentions into manageable safeguards.</li>
+<li style="--toe-hub-dot:#89ffd7">Three cumulative IGs give a practical starting sequence for the 153 safeguards.</li>
+<li style="--toe-hub-dot:#89ffd7">Control topics aid operational ownership.</li>
+<li style="--toe-hub-dot:#89ffd7">Complements management-system and outcome frameworks.</li>
+<li style="--toe-hub-dot:#89ffd7">Explicit versioning supports change reviews.</li>
+</ul>
+</div>
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Weaknesses and limitations</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#f58e97">An IG selection still needs asset scope and risk justification.</li>
+<li style="--toe-hub-dot:#f58e97">A control count can hide weak execution.</li>
+<li style="--toe-hub-dot:#f58e97">Tools rarely satisfy a whole safeguard without process and people.</li>
+<li style="--toe-hub-dot:#f58e97">Mappings do not establish conformity to another standard.</li>
+<li style="--toe-hub-dot:#f58e97">Download and reuse conditions need checking for the intended use.</li>
+</ul>
+</div>
+</div>
+
+<p class="toe-hub-small">Editorial assessment, 07 December 2026 – judgements on usefulness and limits, not publisher claims or an empirical ranking.</p>
+
+<h2 id="sources-version" style="background:#a8cfff">7. Sources &amp; Version</h2>
+
+<p><a href="https://www.cisecurity.org/controls/v8-1">[cis] CIS – CIS Controls v8.1: version scope and update principles</a></p>
+<p><a href="https://www.cisecurity.org/controls/cis-controls-list">[cislist] CIS – the eighteen Critical Security Controls</a></p>
+<p><a href="https://www.cisecurity.org/controls/implementation-groups">[cisig] CIS – Implementation Groups</a></p>
+<p><a href="https://www.cisecurity.org/about-us/media/press-release/center-for-internet-security-releases-cis-controls-v8-1-with-new-governance-recommendations">[cislaunch] CIS – v8.1 launch announcement, 25 June 2024</a></p>
+<p><a href="https://www.cisecurity.org/insights/white-papers/cis-critical-security-controls-v8-1-german">[cisde] CIS Controls v8.1 – German, 4 December 2026</a></p>
+<p><a href="https://www.cisecurity.org/insights/white-papers/cloud-security-alliance-cloud-controls-matrix-ccm-v4-1-cis-controls">[cismap] CIS v8.1 / CSA CCM v4.1 mapping, 6 November 2026</a></p>

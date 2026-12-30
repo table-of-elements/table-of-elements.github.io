@@ -1,0 +1,117 @@
+---
+horizontal: true
+lang: en
+layout: hub-reference
+permalink: /en/reference-hub/mitre-d3fend/
+domain: "03"
+title: "MITRE D3FEND™"
+subtitle: "Countermeasure ontology and knowledge graph · ontology 1.6.0 (31 August 2026) · UI 0.26.1 (23 September 2026)"
+description: "MITRE D3FEND: definition, matrix tactics, core concepts, versions and tooling, working elements, related frameworks and sources."
+---
+
+<h2 id="definition" style="background:#c1e5ff">1. Definition</h2>
+
+<h3 class="toe-hub-sub">What is D3FEND?</h3>
+
+<div class="toe-hub-key">
+<p>A public knowledge base of ways to defend IT systems. It describes defensive techniques and shows which attack techniques they relate to, so security teams can find options and spot gaps. A link between the two does not guarantee that the defence will work.</p>
+<p>Independent editorial overview. D3FEND is published by MITRE; this page does not replace it.</p>
+</div>
+
+<h2 id="overview" style="background:#89ffd7">2. Overview</h2>
+
+<h3>Matrix tactics</h3>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/mitre-d3fend-06a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/mitre-d3fend-06a.svg" width="1195" height="182" loading="lazy" alt="Matrix tactics: Model · Harden · Detect · Isolate · Deceive · Evict · Restore · Represent and strengthen · Observe and separate · Deceive, remove, restore"></a>
+</figure>
+
+<p class="toe-hub-small">The labels organize the public matrix – they are not a mandatory process sequence.</p>
+
+<h2 id="core-concepts" style="background:#f4f49f">3. Core Concepts</h2>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/mitre-d3fend-05a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/mitre-d3fend-05a.svg" width="1195" height="149" loading="lazy" alt="Core concepts: Defensive technique · a described countermeasure mechanism – not a vendor product · Digital artifact · the object acted on or observed · Offensive technique · e.g. ATT&amp;CK behaviour linked by inference"></a>
+</figure>
+
+<p><strong>Typed relationships carry the technical connection – keep relationship type and source context.</strong></p>
+
+<p class="toe-hub-small">Applicability: an inferred offensive/defensive link still needs local prerequisites and evidence; avoid flattening every link into “mitigates”.</p>
+
+<h2 id="structure" style="background:#efba81">4. Structure</h2>
+
+<h3>Versions and tooling</h3>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">Item</th><th scope="col">Meaning and practical boundary</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ontology 1.6.0</th><td data-label="Meaning and practical boundary">Release-note date 31 August 2026 – the knowledge-graph version to cite.</td></tr>
+<tr><th scope="row">UI 0.26.1</th><td data-label="Meaning and practical boundary">Website UI, 23 September 2026 – separate identifier; do not use it to identify the ontology.</td></tr>
+<tr><th scope="row">Ontology 1.0.0</th><td data-label="Meaning and practical boundary">Dated 20 December 2024 – a January 2025 announcement does not replace the artifact date.</td></tr>
+<tr><th scope="row">D3FEND CAD</th><td data-label="Meaning and practical boundary">Official graph diagramming tool: typed graph construction and export; a diagram ≠ operational effectiveness.</td></tr>
+<tr><th scope="row">Controlled snapshot</th><td data-label="Meaning and practical boundary">Download via Resources; preserve version, retrieval date and checksum locally.</td></tr>
+</tbody></table></div>
+
+<h2 id="detailed-elements" style="background:#f58e97">5. Detailed Elements</h2>
+
+<h3>Working elements</h3>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">Working element</th><th scope="col">Decision and evidence to establish</th></tr></thead>
+<tbody>
+<tr><th scope="row">Mechanism description</th><td data-label="Decision and evidence to establish">What a capability changes or observes, the artifact involved, conditions needed.</td></tr>
+<tr><th scope="row">Graph reading</th><td data-label="Decision and evidence to establish">Keep relationship type and source context.</td></tr>
+<tr><th scope="row">Design comparison</th><td data-label="Decision and evidence to establish">Alternative mechanisms for the same need, incl. blind spots and operational consequences.</td></tr>
+<tr><th scope="row">Evidence</th><td data-label="Decision and evidence to establish">Validate the configured mechanism on the relevant resource population.</td></tr>
+<tr><th scope="row">Version record</th><td data-label="Decision and evidence to establish">Knowledge-graph version, identifiers, query/export date, interpretation rationale.</td></tr>
+</tbody></table></div>
+
+<p class="toe-hub-small">Records: countermeasure rationale · architecture comparison · validation result.</p>
+
+<h3>Related frameworks</h3>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong><a href="/en/reference-hub/mitre-attack/">MITRE ATT&amp;CK</a></strong> offensive context.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong><a href="/en/reference-hub/sabsa/">SABSA</a></strong> business-to-architecture traceability.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong><a href="/en/reference-hub/cis-controls/">CIS</a> / ISO controls</strong> management commitments.</li>
+</ul>
+
+<p class="toe-hub-small">The graph does not replace engineering tests, incident analysis or risk acceptance.</p>
+
+<h3>Go deeper: other standards by tactic</h3>
+
+{% include toe/go-deeper.liquid slug="mitre-d3fend" %}
+
+<p class="toe-hub-small">Underlined references have their own page in the Hub; the others will follow. The colour bar shows the Hub domain. The selection is our own editorial work: it shows where a topic continues, not that the standards are equivalent.</p>
+
+<h2 id="strengths-weaknesses" style="background:#b3adf7">6. Strengths &amp; Weaknesses</h2>
+
+<div class="toe-hub-cols">
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Strengths</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#89ffd7">Explains defenses at a mechanism level.</li>
+<li style="--toe-hub-dot:#89ffd7">Typed relations make an architecture rationale more precise than a product list.</li>
+<li style="--toe-hub-dot:#89ffd7">Relationships support traceable reasoning.</li>
+<li style="--toe-hub-dot:#89ffd7">Complements threat-behaviour analysis.</li>
+<li style="--toe-hub-dot:#89ffd7">Can reveal prerequisites and missing interfaces.</li>
+</ul>
+</div>
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Weaknesses and limitations</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#f58e97">Inference is not a measured effectiveness result.</li>
+<li style="--toe-hub-dot:#f58e97">Ontology relationships require careful interpretation.</li>
+<li style="--toe-hub-dot:#f58e97">Coverage varies across defensive mechanisms.</li>
+<li style="--toe-hub-dot:#f58e97">Local configuration and operating behaviour can change results.</li>
+<li style="--toe-hub-dot:#f58e97">UI and ontology releases have separate identifiers – mixing them breaks reproducibility.</li>
+</ul>
+</div>
+</div>
+
+<p class="toe-hub-small">Editorial assessment, 07 December 2026 – judgements on usefulness and limits, not publisher claims or an empirical ranking.</p>
+
+<h2 id="sources-version" style="background:#a8cfff">7. Sources &amp; Version</h2>
+
+<p><a href="https://d3fend.mitre.org/">[d3] MITRE D3FEND matrix – version banner 1.6.0</a></p>
+<p><a href="https://d3fend.mitre.org/about/">[d3about] MITRE – About D3FEND: concepts and typed relationships</a></p>
+<p><a href="https://d3fend.mitre.org/changelog/">[d3log] MITRE D3FEND – UI change log</a></p>
+<p><a href="https://d3fend.mitre.org/resources/">[d3res] MITRE D3FEND – Resources: ontology release history</a></p>

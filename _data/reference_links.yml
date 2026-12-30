@@ -190,3 +190,299 @@ verism:
     refs:
       - { ref: "FitSM", why: "process model" }
       - { ref: "SRE", why: "reliable operation" }
+
+iso-iec-27000:
+  - label: "27001 Management system"
+    refs:
+      - { ref: "ISO Harmonized Structure", why: "shared clause structure" }
+      - { ref: "IMS", why: "one system for several standards" }
+      - { ref: "ISO/IEC 20000", why: "service management system" }
+      - { ref: "BSI IT-Grundschutz", why: "method for building an ISMS" }
+  - label: "27002 and 27017 Controls"
+    refs:
+      - { ref: "CIS Controls 8.1", why: "prioritized safeguards" }
+      - { ref: "NIST SP 800", why: "control catalogue (SP 800-53)" }
+      - { ref: "CSA CCM 4.1", why: "cloud controls" }
+  - label: "27005 Risk"
+    refs:
+      - { ref: "ISO 31000", why: "risk management" }
+      - { ref: "IEC 31010", why: "risk assessment techniques" }
+      - { ref: "FAIR", why: "risk in numbers" }
+  - label: "27006-1 Audit and certification"
+    refs:
+      - { ref: "ISO 19011", why: "auditing management systems" }
+  - label: "27018 and 27701 Privacy"
+    refs:
+      - { ref: "ISO/IEC 27701", why: "privacy management system" }
+      - { ref: "DSGVO / GDPR", why: "personal data" }
+  - label: "Legal duties"
+    refs:
+      - { ref: "NIS2", why: "security measures and reporting" }
+      - { ref: "DORA", why: "digital resilience in finance" }
+
+nist-csf:
+  - label: "Govern"
+    refs:
+      - { ref: "ISO/IEC 38500:2024", why: "governance principles" }
+      - { ref: "COBIT 7", why: "governance system for IT" }
+      - { ref: "COSO ERM", why: "risk, strategy and performance" }
+  - label: "Identify"
+    refs:
+      - { ref: "CIS Controls 8.1", why: "asset inventory" }
+      - { ref: "ISO 31000", why: "risk management" }
+      - { ref: "FAIR", why: "risk in numbers" }
+  - label: "Protect"
+    refs:
+      - { ref: "ISO/IEC 27000", why: "control guidance (ISO/IEC 27002)" }
+      - { ref: "Zero Trust", why: "access to resources" }
+      - { ref: "OWASP", why: "application security" }
+  - label: "Detect"
+    refs:
+      - { ref: "MITRE ATT&CK", why: "adversary behaviour" }
+      - { ref: "MITRE D3FEND", why: "detection mechanisms" }
+  - label: "Respond"
+    refs:
+      - { ref: "NIST SP 800", why: "security incidents (SP 800-61)" }
+      - { ref: "ITIL", why: "incident practice" }
+      - { ref: "NIS2", why: "incident reporting duties" }
+  - label: "Recover"
+    refs:
+      - { ref: "ISO 22301", why: "business continuity" }
+      - { ref: "ISO 22316", why: "organizational resilience" }
+
+nist-sp-800:
+  - label: "Risk (800-30, 800-37, 800-39)"
+    refs:
+      - { ref: "ISO 31000", why: "risk management" }
+      - { ref: "IEC 31010", why: "risk assessment techniques" }
+      - { ref: "FAIR", why: "risk in numbers" }
+  - label: "Controls (800-53, 53A, 53B)"
+    refs:
+      - { ref: "ISO/IEC 27000", why: "control guidance (ISO/IEC 27002)" }
+      - { ref: "CIS Controls 8.1", why: "prioritized safeguards" }
+      - { ref: "CSA CCM 4.1", why: "cloud controls" }
+  - label: "Incident response (800-61)"
+    refs:
+      - { ref: "NIST CSF 2.0", why: "respond and recover outcomes" }
+      - { ref: "MITRE ATT&CK", why: "adversary behaviour" }
+      - { ref: "ITIL", why: "incident practice" }
+      - { ref: "NIS2", why: "incident reporting duties" }
+  - label: "Contingency planning (800-34)"
+    refs:
+      - { ref: "ISO 22301", why: "business continuity" }
+  - label: "Secure development (800-218)"
+    refs:
+      - { ref: "OWASP", why: "application security" }
+      - { ref: "DevOps / DevSecOps", why: "security in the pipeline" }
+      - { ref: "ISO/IEC/IEEE 12207", why: "software lifecycle" }
+
+bsi-it-grundschutz:
+  - label: "ISMS method (200-1, 200-2, 300-1)"
+    refs:
+      - { ref: "ISO/IEC 27000", why: "ISMS requirements (ISO/IEC 27001)" }
+      - { ref: "ISO Harmonized Structure", why: "shared clause structure" }
+  - label: "Risk analysis (200-3)"
+    refs:
+      - { ref: "ISO 31000", why: "risk management" }
+      - { ref: "IEC 31010", why: "risk assessment techniques" }
+  - label: "Business continuity (200-4)"
+    refs:
+      - { ref: "ISO 22301", why: "business continuity" }
+      - { ref: "ISO 22316", why: "organizational resilience" }
+  - label: "Requirements (Kompendium, Grundschutz++)"
+    refs:
+      - { ref: "CIS Controls 8.1", why: "prioritized safeguards" }
+      - { ref: "NIST SP 800", why: "control catalogue (SP 800-53)" }
+      - { ref: "IEC 62443", why: "industrial systems" }
+  - label: "Audit and legal duties"
+    refs:
+      - { ref: "ISO 19011", why: "auditing management systems" }
+      - { ref: "NIS2", why: "security measures and reporting" }
+
+cis-controls:
+  - label: "Asset and software visibility"
+    refs:
+      - { ref: "ITIL", why: "asset and configuration management" }
+      - { ref: "MITRE D3FEND", why: "modelling the environment" }
+  - label: "Identity and configuration"
+    refs:
+      - { ref: "Zero Trust", why: "access to resources" }
+      - { ref: "NIST SP 800", why: "control catalogue (SP 800-53)" }
+      - { ref: "DevOps / DevSecOps", why: "automated configuration" }
+  - label: "Exposure and observation"
+    refs:
+      - { ref: "MITRE ATT&CK", why: "adversary behaviour" }
+      - { ref: "MITRE D3FEND", why: "detection mechanisms" }
+  - label: "Resilience and delivery ecosystem"
+    refs:
+      - { ref: "ISO 22301", why: "business continuity" }
+      - { ref: "OWASP", why: "application security" }
+      - { ref: "SIAM", why: "several suppliers" }
+      - { ref: "NIS2", why: "supply chain security" }
+
+mitre-attack:
+  - label: "Threat selection"
+    refs:
+      - { ref: "FAIR", why: "risk in numbers" }
+      - { ref: "ISO 31000", why: "risk management" }
+      - { ref: "NIST CSF 2.0", why: "cybersecurity outcomes" }
+  - label: "Detection and response"
+    refs:
+      - { ref: "MITRE D3FEND", why: "countermeasure mechanisms" }
+      - { ref: "NIST SP 800", why: "security incidents (SP 800-61)" }
+      - { ref: "SRE", why: "monitoring and incident practice" }
+  - label: "Prevention"
+    refs:
+      - { ref: "CIS Controls 8.1", why: "prioritized safeguards" }
+      - { ref: "Zero Trust", why: "access to resources" }
+  - label: "ICS matrix"
+    refs:
+      - { ref: "IEC 62443", why: "industrial systems" }
+  - label: "AI-related techniques"
+    refs:
+      - { ref: "OWASP GenAI Security", why: "risks of generative AI" }
+      - { ref: "NIST AI RMF", why: "AI risk management" }
+
+mitre-d3fend:
+  - label: "Model"
+    refs:
+      - { ref: "ITIL", why: "asset and configuration management" }
+      - { ref: "ArchiMate 4", why: "architecture models" }
+  - label: "Harden"
+    refs:
+      - { ref: "CIS Controls 8.1", why: "secure configuration" }
+      - { ref: "OWASP", why: "application security" }
+  - label: "Detect"
+    refs:
+      - { ref: "MITRE ATT&CK", why: "adversary behaviour" }
+      - { ref: "SRE", why: "monitoring and incident practice" }
+  - label: "Isolate"
+    refs:
+      - { ref: "Zero Trust", why: "access to resources" }
+      - { ref: "IEC 62443", why: "zones and conduits" }
+  - label: "Deceive and Evict"
+    refs:
+      - { ref: "NIST SP 800", why: "security incidents (SP 800-61)" }
+  - label: "Restore"
+    refs:
+      - { ref: "ISO 22301", why: "business continuity" }
+
+owasp:
+  - label: "Top 10 and API Security Top 10"
+    refs:
+      - { ref: "MITRE ATT&CK", why: "adversary behaviour" }
+      - { ref: "CIS Controls 8.1", why: "application software security" }
+  - label: "ASVS"
+    refs:
+      - { ref: "ISO/IEC 25010", why: "security as a quality characteristic" }
+      - { ref: "NIST SP 800", why: "secure development (SP 800-218)" }
+  - label: "SAMM"
+    refs:
+      - { ref: "CMMI 3.0", why: "process maturity" }
+      - { ref: "ISO/IEC/IEEE 12207", why: "software lifecycle" }
+  - label: "WSTG"
+    refs:
+      - { ref: "DevOps / DevSecOps", why: "tests in the pipeline" }
+  - label: "AI applications and legal duties"
+    refs:
+      - { ref: "OWASP GenAI Security", why: "risks of generative AI" }
+      - { ref: "CRA", why: "products with digital elements" }
+      - { ref: "DSGVO / GDPR", why: "personal data" }
+
+iec-62443:
+  - label: "Asset owner"
+    refs:
+      - { ref: "ISO/IEC 27000", why: "information security" }
+      - { ref: "NIS2", why: "security measures and reporting" }
+      - { ref: "ISO 45001", why: "occupational safety" }
+  - label: "Service provider"
+    refs:
+      - { ref: "ITIL", why: "supplier management" }
+      - { ref: "SIAM", why: "several suppliers" }
+  - label: "System"
+    refs:
+      - { ref: "MITRE ATT&CK", why: "ICS matrix" }
+      - { ref: "Zero Trust", why: "access to resources" }
+      - { ref: "ISO/IEC/IEEE 15288", why: "systems lifecycle" }
+  - label: "Component / product"
+    refs:
+      - { ref: "CRA", why: "products with digital elements" }
+      - { ref: "OWASP", why: "application security" }
+      - { ref: "ISO/IEC/IEEE 12207", why: "software lifecycle" }
+
+csa-ccm:
+  - label: "Shared responsibility"
+    refs:
+      - { ref: "SIAM", why: "several suppliers" }
+      - { ref: "COBIT 7", why: "governance system for IT" }
+      - { ref: "DORA", why: "ICT third-party risk in finance" }
+  - label: "Control matrix"
+    refs:
+      - { ref: "ISO/IEC 27000", why: "cloud controls (ISO/IEC 27017)" }
+      - { ref: "CIS Controls 8.1", why: "prioritized safeguards" }
+      - { ref: "Zero Trust", why: "access to resources" }
+  - label: "CAIQ and assurance"
+    refs:
+      - { ref: "ISO 19011", why: "auditing management systems" }
+      - { ref: "Three Lines Model", why: "roles in governance and assurance" }
+  - label: "Privacy"
+    refs:
+      - { ref: "DSGVO / GDPR", why: "personal data" }
+      - { ref: "ISO/IEC 27701", why: "privacy management system" }
+  - label: "AI Controls Matrix"
+    refs:
+      - { ref: "ISO/IEC 42001", why: "AI management system" }
+      - { ref: "NIST AI RMF", why: "AI risk management" }
+
+zero-trust:
+  - label: "Identity"
+    refs:
+      - { ref: "CIS Controls 8.1", why: "account and access management" }
+      - { ref: "ISO/IEC 27000", why: "control guidance (ISO/IEC 27002)" }
+  - label: "Devices"
+    refs:
+      - { ref: "CIS Controls 8.1", why: "asset inventory" }
+      - { ref: "ITIL", why: "asset and configuration management" }
+  - label: "Networks"
+    refs:
+      - { ref: "IEC 62443", why: "zones and conduits" }
+      - { ref: "MITRE D3FEND", why: "isolation mechanisms" }
+  - label: "Applications / Workloads"
+    refs:
+      - { ref: "OWASP", why: "application security" }
+      - { ref: "DevOps / DevSecOps", why: "security in the pipeline" }
+      - { ref: "CSA CCM 4.1", why: "cloud controls" }
+  - label: "Data"
+    refs:
+      - { ref: "DSGVO / GDPR", why: "personal data" }
+      - { ref: "ISO/IEC 27701", why: "privacy management system" }
+  - label: "Cross-cutting capabilities"
+    refs:
+      - { ref: "MITRE ATT&CK", why: "adversary behaviour" }
+      - { ref: "COBIT 7", why: "governance system for IT" }
+
+sabsa:
+  - label: "Contextual"
+    refs:
+      - { ref: "BIZBOK", why: "business architecture" }
+      - { ref: "ISO 31000", why: "risk management" }
+  - label: "Conceptual"
+    refs:
+      - { ref: "TOGAF", why: "enterprise architecture" }
+      - { ref: "Zachman Framework", why: "views of an architecture" }
+  - label: "Logical"
+    refs:
+      - { ref: "ArchiMate 4", why: "architecture models" }
+      - { ref: "Zero Trust", why: "access to resources" }
+  - label: "Physical"
+    refs:
+      - { ref: "MITRE D3FEND", why: "countermeasure mechanisms" }
+      - { ref: "NIST SP 800", why: "control catalogue (SP 800-53)" }
+  - label: "Component"
+    refs:
+      - { ref: "CIS Controls 8.1", why: "secure configuration" }
+      - { ref: "OWASP", why: "application security" }
+  - label: "Operational"
+    refs:
+      - { ref: "ITIL", why: "running services" }
+      - { ref: "ISO/IEC 20000", why: "service management system" }

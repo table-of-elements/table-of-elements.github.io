@@ -1,0 +1,21 @@
+{% comment %} Änderungslog des Reference Hub (DE und EN). Inhalte: _data/reference_hub_changelog.yml {% endcomment %}
+{% assign log_text = 'text_' | append: page.lang %}
+{% assign log_date = 'date_' | append: page.lang %}
+{% if page.lang == 'de' %}
+  {% assign log_h1 = 'Datum' %}{% assign log_h2 = 'Art' %}{% assign log_h3 = 'Änderung' %}
+{% else %}
+  {% assign log_h1 = 'Date' %}{% assign log_h2 = 'Type' %}{% assign log_h3 = 'Change' %}
+{% endif %}
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">{{ log_h1 }}</th><th scope="col">{{ log_h2 }}</th><th scope="col">{{ log_h3 }}</th></tr></thead>
+<tbody>
+{% for e in site.data.reference_hub_changelog %}
+{% case e.type %}
+  {% when 'new' %}{% if page.lang == 'de' %}{% assign log_type = 'Neu' %}{% else %}{% assign log_type = 'New' %}{% endif %}
+  {% when 'update' %}{% if page.lang == 'de' %}{% assign log_type = 'Aktualisiert' %}{% else %}{% assign log_type = 'Updated' %}{% endif %}
+  {% when 'correction' %}{% if page.lang == 'de' %}{% assign log_type = 'Korrigiert' %}{% else %}{% assign log_type = 'Corrected' %}{% endif %}
+  {% else %}{% if page.lang == 'de' %}{% assign log_type = 'Redaktionell' %}{% else %}{% assign log_type = 'Editorial' %}{% endif %}
+{% endcase %}
+<tr><th scope="row">{{ e[log_date] }}</th><td data-label="{{ log_h2 }}">{{ log_type }}</td><td data-label="{{ log_h3 }}">{{ e[log_text] | escape }}{% if e.refs %}<br>{% for t in e.refs %}{% assign log_url = nil %}{% for d in site.data.reference_hub %}{% for g in d.groups %}{% for r in g.items %}{% if r.title == t %}{% assign log_url = r.url %}{% endif %}{% endfor %}{% endfor %}{% endfor %}{% if log_url %}<a href="{{ log_url | relative_url }}" hreflang="en">{{ t | escape }}</a>{% else %}{{ t | escape }}{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %}{% endif %}</td></tr>
+{% endfor %}
+</tbody></table></div>

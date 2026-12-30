@@ -41,18 +41,18 @@
   color: '#a23b52'
   groups:
     - items:
-        - { title: ISO/IEC 27000, sub_de: Normenfamilie (Auswahl), sub_en: Family of standards (selection) }
-        - { title: NIST CSF 2.0, sub_de: Cybersecurity Framework, sub_en: Cybersecurity Framework }
-        - { title: NIST SP 800, sub_de: Publikationsreihe (Auswahl), sub_en: Publication series (selection) }
-        - { title: BSI IT-Grundschutz, sub_de: 200er-Reihe / Grundschutz++, sub_en: 200 series / Grundschutz++ }
-        - { title: CIS Controls 8.1 }
-        - { title: MITRE ATT&CK }
-        - { title: MITRE D3FEND }
-        - { title: OWASP, sub_de: Anwendungssicherheit (Auswahl), sub_en: Application security (selection) }
-        - { title: IEC 62443, sub_de: Industrielle Cybersecurity (Auswahl), sub_en: Industrial cybersecurity (selection) }
-        - { title: CSA CCM 4.1, sub_de: Cloud Controls Matrix, sub_en: Cloud Controls Matrix }
-        - { title: Zero Trust, sub_de: Auswahl, sub_en: Selection }
-        - { title: SABSA, sub_de: Öffentlicher Überblick, sub_en: Public overview }
+        - { title: ISO/IEC 27000, sub_de: 'ISO/IEC · Normenfamilie (Auswahl)', sub_en: 'ISO/IEC · Family of standards (selection)', url: /en/reference-hub/iso-iec-27000/ }
+        - { title: NIST CSF 2.0, sub_de: 'NIST · Cybersecurity Framework', sub_en: 'NIST · Cybersecurity Framework', url: /en/reference-hub/nist-csf/ }
+        - { title: NIST SP 800, sub_de: 'NIST · Publikationsreihe (Auswahl)', sub_en: 'NIST · Publication series (selection)', url: /en/reference-hub/nist-sp-800/ }
+        - { title: BSI IT-Grundschutz, sub_de: 'BSI · 200er-Reihe / Grundschutz++', sub_en: 'BSI · 200 series / Grundschutz++', url: /en/reference-hub/bsi-it-grundschutz/ }
+        - { title: CIS Controls 8.1, sub_de: 'Center for Internet Security · 2024', sub_en: 'Center for Internet Security · 2024', url: /en/reference-hub/cis-controls/ }
+        - { title: MITRE ATT&CK, sub_de: 'MITRE · Wissensbasis zu Angriffsverhalten', sub_en: 'MITRE · Knowledge base of adversary behaviour', url: /en/reference-hub/mitre-attack/ }
+        - { title: MITRE D3FEND, sub_de: 'MITRE · Wissensgraph zu Schutzmaßnahmen', sub_en: 'MITRE · Knowledge graph of countermeasures', url: /en/reference-hub/mitre-d3fend/ }
+        - { title: OWASP, sub_de: 'OWASP Foundation · Anwendungssicherheit (Auswahl)', sub_en: 'OWASP Foundation · Application security (selection)', url: /en/reference-hub/owasp/ }
+        - { title: IEC 62443, sub_de: 'IEC · Industrielle Cybersecurity (Auswahl)', sub_en: 'IEC · Industrial cybersecurity (selection)', url: /en/reference-hub/iec-62443/ }
+        - { title: CSA CCM 4.1, sub_de: 'Cloud Security Alliance · Cloud Controls Matrix', sub_en: 'Cloud Security Alliance · Cloud Controls Matrix', url: /en/reference-hub/csa-ccm/ }
+        - { title: Zero Trust, sub_de: 'NIST, CISA, BSI · Auswahl', sub_en: 'NIST, CISA, BSI · Selection', url: /en/reference-hub/zero-trust/ }
+        - { title: SABSA, sub_de: 'The SABSA Institute · Öffentlicher Überblick', sub_en: 'The SABSA Institute · Public overview', url: /en/reference-hub/sabsa/ }
 - id: '04'
   title_de: Qualitätsmanagement & Prozessverbesserung
   title_en: Quality Management & Process Improvement

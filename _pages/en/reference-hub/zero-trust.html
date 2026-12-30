@@ -1,0 +1,118 @@
+---
+horizontal: true
+lang: en
+layout: hub-reference
+permalink: /en/reference-hub/zero-trust/
+domain: "03"
+title: "Zero Trust Architecture"
+subtitle: "NIST SP 800-207 / 207A / 1800-35 | CISA ZTMM v2.0 | BSI 2023"
+description: "Zero Trust architecture: definition, decision and enforcement, CISA maturity pillars, publications, migration cycle and sources."
+---
+
+<h2 id="definition" style="background:#c1e5ff">1. Definition</h2>
+
+<h3 class="toe-hub-sub">What is Zero Trust?</h3>
+
+<div class="toe-hub-key">
+<p>A security approach in which nobody is trusted just because they are inside the company network. Each request is checked: who is asking, from which device, and for what? Zero Trust is a way of designing security, not a product you can buy.</p>
+<p>Independent editorial overview. The publications come from NIST, CISA and BSI; this page does not replace them.</p>
+</div>
+
+<h2 id="overview" style="background:#89ffd7">2. Overview</h2>
+
+<h3>Decision and enforcement</h3>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/zero-trust-06a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/zero-trust-06a.svg" width="1195" height="364" loading="lazy" alt="Decision and enforcement: Policy decision · Is access appropriate? (policy, context) · Subject · user · device · service identity · Policy enforcement · applies the decision · Protected resource · service · data · workflow · Continuous context: identity, device state and signals change – define how access is reassessed and revoked"></a>
+</figure>
+
+<p class="toe-hub-small">Editorial simplification of the separation between deciding and enforcing – not the NIST reference figure.</p>
+
+<h2 id="core-concepts" style="background:#f4f49f">3. Core Concepts</h2>
+
+<ul class="toe-hub-cards">
+<li style="--toe-hub-dot:#a8cfff"><strong>Resource-focused access</strong><br>The access decision concerns a resource and purpose, not merely entry into a network.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>Policy decision and enforcement</strong><br>Separate deciding whether access is appropriate from enforcing that decision.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong>Continuous context</strong><br>Identity, device state and relevant signals can change; define how access is reassessed and revoked.</li>
+</ul>
+
+<h2 id="structure" style="background:#efba81">4. Structure</h2>
+
+<h3>CISA Zero Trust Maturity Model v2.0 – pillars</h3>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/zero-trust-07a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/zero-trust-07a.svg" width="1195" height="396" loading="lazy" alt="CISA Zero Trust Maturity Model v2.0 – pillars: Identity · Devices · Networks · Applications / Workloads · Data · Visibility and analytics · Automation and orchestration · Governance"></a>
+</figure>
+
+<p class="toe-hub-small">Five pillars and three cross-cutting capabilities (April 2023). Use maturity planning for context-specific improvements – not a product claim.</p>
+
+<h3>Publication selection</h3>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">Publication</th><th scope="col">Role and practical boundary</th></tr></thead>
+<tbody>
+<tr><th scope="row">NIST SP 800-207 (Aug 2020)</th><td data-label="Role and practical boundary">Architecture perspective: resource access, policy and trust/context inputs.</td></tr>
+<tr><th scope="row">NIST SP 800-207A (Sep 2023)</th><td data-label="Role and practical boundary">Application/service identities and access policy in cloud-native multi-cloud settings.</td></tr>
+<tr><th scope="row">NIST SP 1800-35 (10 Jun 2025)</th><td data-label="Role and practical boundary">Final practice guide: 19 example implementations – models, not mandatory product choices.</td></tr>
+<tr><th scope="row">CISA ZTMM v2.0 (Apr 2023)</th><td data-label="Role and practical boundary">Separate adoption and maturity-planning reference.</td></tr>
+<tr><th scope="row">BSI position paper (2023)</th><td data-label="Role and practical boundary">German conceptual discussion; treat market observations as dated.</td></tr>
+</tbody></table></div>
+
+<h2 id="detailed-elements" style="background:#f58e97">5. Detailed Elements</h2>
+
+<h3>Editorial migration cycle</h3>
+
+<figure class="toe-hub-fig" style="max-width:926px">
+<a href="/assets/img/hub/zero-trust-09a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/zero-trust-09a.svg" width="926" height="403" loading="lazy" alt="Editorial migration cycle: Resource inventory · Operational verification · Decision policy · One · resource · at a time · Scoped pilot · Signals and dependencies"></a>
+</figure>
+
+<p class="toe-hub-small">Records: access-path design · exception register · migration evidence. Preserve recovery paths; validate legitimate access before expanding enforcement.</p>
+
+<h3>Related frameworks</h3>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong><a href="/en/reference-hub/sabsa/">SABSA</a></strong> business-driven architecture decisions.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong><a href="/en/reference-hub/nist-csf/">CSF</a> and <a href="/en/reference-hub/iso-iec-27000/">ISO/IEC 27001</a></strong> governance and risk.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong><a href="/en/reference-hub/cis-controls/">CIS Controls</a></strong> implementation practices.</li>
+<li style="--toe-hub-dot:#efba81"><strong><a href="/en/reference-hub/csa-ccm/">CSA CCM</a></strong> cloud responsibilities.</li>
+<li style="--toe-hub-dot:#f58e97"><strong><a href="/en/reference-hub/iec-62443/">IEC 62443</a></strong> industrial constraints and lifecycle thinking.</li>
+</ul>
+
+<h3>Go deeper: other standards by pillar</h3>
+
+{% include toe/go-deeper.liquid slug="zero-trust" %}
+
+<p class="toe-hub-small">Underlined references have their own page in the Hub; the others will follow. The colour bar shows the Hub domain. The selection is our own editorial work: it shows where a topic continues, not that the standards are equivalent.</p>
+
+<h2 id="strengths-weaknesses" style="background:#b3adf7">6. Strengths &amp; Weaknesses</h2>
+
+<div class="toe-hub-cols">
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Strengths</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#89ffd7">Challenges unjustified location-based trust.</li>
+<li style="--toe-hub-dot:#89ffd7">Makes resource access decisions explicit.</li>
+<li style="--toe-hub-dot:#89ffd7">Connects identity and technical state.</li>
+<li style="--toe-hub-dot:#89ffd7">NIST 1800-35 turns principles into concrete integration examples for a pilot.</li>
+<li style="--toe-hub-dot:#89ffd7">A separate maturity view helps coordinate investments.</li>
+</ul>
+</div>
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Weaknesses and limitations</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#f58e97">Identity and telemetry quality constrain the architecture.</li>
+<li style="--toe-hub-dot:#f58e97">Legacy protocols and devices may need compensating arrangements.</li>
+<li style="--toe-hub-dot:#f58e97">Central decision services can create operational dependencies.</li>
+<li style="--toe-hub-dot:#f58e97">The 19 examples do not prove compatibility or resilience of a different local stack.</li>
+<li style="--toe-hub-dot:#f58e97">A product label does not demonstrate adoption or effectiveness.</li>
+</ul>
+</div>
+</div>
+
+<p class="toe-hub-small">Editorial assessment, 07 December 2026 – judgements on usefulness and limits, not publisher claims or an empirical ranking.</p>
+
+<h2 id="sources-version" style="background:#a8cfff">7. Sources &amp; Version</h2>
+
+<p><a href="https://csrc.nist.gov/pubs/sp/800/207/final">[zt] NIST SP 800-207, August 2020 – Zero Trust Architecture</a></p>
+<p><a href="https://www.cisa.gov/sites/default/files/2023-04/zero_trust_maturity_model_v2_508.pdf">[ztc] CISA – Zero Trust Maturity Model v2.0, April 2023</a></p>
+<p><a href="https://csrc.nist.gov/pubs/sp/1800/35/final">[ztimpl] NIST SP 1800-35 final, 10 June 2025 – Implementing a ZTA</a></p>
+<p><a href="https://csrc.nist.gov/pubs/sp/800/207/A/final">[ztcloud] NIST SP 800-207A, September 2023 – cloud-native access control</a></p>
+<p><a href="https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeLeitlinien/Zero-Trust/Zero-Trust_04072023.pdf?__blob=publicationFile&amp;v=4">[ztbsi] BSI – Positionspapier Zero Trust 2023</a></p>
