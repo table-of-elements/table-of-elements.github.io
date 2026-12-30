@@ -83,7 +83,7 @@ permalink: /de/
       </div>
       <div class="toe-flex-1">
         <h3 class="mt-0">Überblick über 88 Standards und Frameworks verschiedener Herausgeber</h3>
-        <p>Von PMBOK und ITIL bis ISO 27000, DSGVO und EU AI Act: Orientierung und Anknüpfungspunkte zu den Regelwerken rund um deine Projekte, vor allem für Schulungszwecke.</p>
+        <p>Von PMBOK und ITIL bis ISO 27000, DSGVO und EU AI Act: Orientierung und Anknüpfungspunkte zu den Regelwerken rund um deine Projekte, redaktionell zusammengefasst.</p>
         <a class="btn btn-primary" href="{{ '/de/reference-hub/' | relative_url }}">Zum Reference Hub</a>
       </div>
     </div>

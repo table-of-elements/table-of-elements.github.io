@@ -1,0 +1,15 @@
+{% comment %}
+  Querverweise aus _data/reference_links.yml.
+  slug = Schlüssel der Referenz; mit row (ab 1) nur die Zeile dieser Frage, sonst alle Zeilen als eigene Übersicht.
+{% endcomment %}
+{% assign gd_rows = site.data.reference_links[include.slug] %}
+{% unless include.row %}<div class="toe-hub-pmap toe-hub-pm-deep">
+<ol>
+{% endunless %}{% for r in gd_rows %}{% if include.row == nil or include.row == forloop.index %}{% unless include.row %}<li>
+<h4>{{ r.label | escape }}</h4>
+{% endunless %}<p class="toe-hub-pm-more">{% if include.row %}<b>Go deeper</b>{% endif %}{% for x in r.refs %}{% for d in site.data.reference_hub %}{% for g in d.groups %}{% for i in g.items %}{% if i.title == x.ref %}
+{% if i.url %}<a href="{{ i.url | relative_url }}" style="--toe-hub-dot:{{ d.color }}"><strong>{{ i.title | escape }}</strong> {{ x.why | escape }}</a>{% else %}<span style="--toe-hub-dot:{{ d.color }}"><strong>{{ i.title | escape }}</strong> {{ x.why | escape }}</span>{% endif %}{% endif %}{% endfor %}{% endfor %}{% endfor %}{% endfor %}
+</p>
+{% unless include.row %}</li>
+{% endunless %}{% endif %}{% endfor %}{% unless include.row %}</ol>
+</div>{% endunless %}

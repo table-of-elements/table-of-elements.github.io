@@ -17,13 +17,14 @@
 
   <!-- Body -->
   <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
+    <a class="toe-skip" href="#toe-main">{% if page.lang == 'de' %}Zum Inhalt springen{% else %}Skip to content{% endif %}</a>
     <!-- Header -->
     {% if page.permalink != '/' %}
       {% include header.liquid %}
     {% endif %}
 
     <!-- Content -->
-    <div class="container mt-5" role="main">
+    <div class="container mt-5" role="main" id="toe-main" tabindex="-1">
       {% if page.toc and page.toc.sidebar %}
         {% if page.toc.sidebar == 'right' %}
           <div class="row">

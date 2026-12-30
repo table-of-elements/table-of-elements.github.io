@@ -26,13 +26,13 @@
   color: '#1f6f8b'
   groups:
     - items:
-        - { title: ITIL }
-        - { title: COBIT 7 }
-        - { title: ISO/IEC 20000, sub_de: Service-Management, sub_en: Service management }
-        - { title: 'ISO/IEC 38500:2024', sub_de: IT-Governance, sub_en: IT governance }
-        - { title: FitSM, sub_de: 3.x-Familie, sub_en: 3.x family }
-        - { title: SIAM, sub_de: Body of Knowledge 2025, sub_en: 2025 Body of Knowledge }
-        - { title: VeriSM }
+        - { title: ITIL, sub_de: PeopleCert · Version 5 (2026), sub_en: PeopleCert · Version 5 (2026), url: /en/reference-hub/itil/ }
+        - { title: COBIT 7, sub_de: 'ISACA · 2026', sub_en: 'ISACA · 2026', url: /en/reference-hub/cobit-7/ }
+        - { title: ISO/IEC 20000, sub_de: ISO/IEC · Service-Management, sub_en: ISO/IEC · Service management, url: /en/reference-hub/iso-iec-20000/ }
+        - { title: 'ISO/IEC 38500:2024', sub_de: ISO/IEC · IT-Governance, sub_en: ISO/IEC · IT governance, url: /en/reference-hub/iso-iec-38500/ }
+        - { title: FitSM, sub_de: FitSM e.V. · 3.x-Familie, sub_en: FitSM e.V. · 3.x family, url: /en/reference-hub/fitsm/ }
+        - { title: SIAM, sub_de: Scopism · Body of Knowledge 2025, sub_en: Scopism · 2025 Body of Knowledge, url: /en/reference-hub/siam/ }
+        - { title: VeriSM, sub_de: IFDC · 2017 / 2018, sub_en: IFDC · 2017 / 2018, url: /en/reference-hub/verism/ }
 - id: '03'
   title_de: Cybersecurity & Informationssicherheit
   title_en: Cybersecurity & Information Security
