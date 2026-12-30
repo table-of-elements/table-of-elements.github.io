@@ -130,6 +130,15 @@
   scroll-margin-top: 80px;
 }
 
+@media (max-width: 359px) {
+  .toe-hub-head > div,
+  .toe-hero-center h1 {
+    hyphens: auto;
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+}
+
 .toe-hub-head {
   display: flex;
   gap: 16px;
@@ -398,6 +407,52 @@ a.toe-hub-ref:focus {
   }
 }
 
+// Handy: jede Zeile als Block untereinander, Spaltentitel aus data-label
+@media (max-width: 575px) {
+  .toe-hub-table {
+    table,
+    tbody,
+    tr,
+    th,
+    td {
+      display: block;
+    }
+
+    thead {
+      display: none;
+    }
+
+    tr {
+      border-bottom: 1px solid #d5dae5;
+      padding: 10px 12px;
+    }
+
+    tbody th,
+    tbody td {
+      border: 0;
+      min-width: 0;
+      padding: 0;
+    }
+
+    td[data-label] {
+      margin-top: 8px;
+
+      &::before {
+        color: #55607a;
+        content: attr(data-label);
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+      }
+    }
+
+    tbody,
+    tr {
+      background: #fff;
+    }
+  }
+}
+
 .toe-hub-table th span {
   font-size: 13.5px;
   font-weight: 400;
@@ -567,6 +622,9 @@ a.toe-hub-ref:focus {
   button {
     display: block;
     margin: 0 0 8px auto;
+    position: sticky;
+    top: 0;
+    z-index: 1;
   }
 
   div {
@@ -580,6 +638,12 @@ a.toe-hub-ref:focus {
     margin: 0 auto;
     min-width: 1000px;
     width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  #toe-hub-dialog svg {
+    min-width: 1500px;
   }
 }
 
