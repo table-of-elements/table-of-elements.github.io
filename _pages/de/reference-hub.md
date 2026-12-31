@@ -28,8 +28,8 @@ description: "Reference Hub: Überblick über 88 Standards, Frameworks und Regel
 
 {% include toe/reference-hub-structure.liquid %}
 
-<p class="toe-hub-wip"><strong>Work in Progress:</strong> Der Reference Hub ist noch im Aufbau. Weiße Kacheln kannst du schon anklicken, zu den grauen gibt es noch keine Unterseite.<br><strong>Sprache:</strong> Die Detailseiten gibt es nur auf Englisch.<br><strong>Feedback:</strong> Du hast einen Fehler gefunden oder einen Verbesserungsvorschlag? Schreib uns an <a href="mailto:{{ site.email }}?subject=Reference%20Hub">{{ site.email }}</a>.</p>
+<p class="toe-hub-wip"><strong>Work in Progress:</strong> Der Reference Hub ist noch im Aufbau. Weiße Kacheln kannst du schon anklicken, zu den grauen gibt es noch keine Unterseite.<br><strong>Sprache:</strong> Die Detailseiten gibt es nur auf Englisch.<br><strong>Änderungen:</strong> Was neu ist oder überarbeitet wurde, steht im <a href="/de/reference-hub/aenderungen/">Änderungslog</a>.<br><strong>Feedback:</strong> Du hast einen Fehler gefunden oder einen Verbesserungsvorschlag? Schreib uns an <a href="mailto:{{ site.email }}?subject=Reference%20Hub">{{ site.email }}</a>.</p>
 
 {% include toe/reference-hub.liquid %}
 
-<p class="toe-hub-note">Alle genannten Standards und Marken gehören ihren jeweiligen Inhabern. Der Reference Hub ersetzt nicht die Originalpublikationen. Stand: Dezember 2026.</p>
+<p class="toe-hub-note">Alle genannten Standards und Marken gehören ihren jeweiligen Inhabern. Der Reference Hub ersetzt nicht die Originalpublikationen. Stand: Dezember 2026. <a href="/de/reference-hub/aenderungen/">Zum Änderungslog</a></p>

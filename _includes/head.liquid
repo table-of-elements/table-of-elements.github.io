@@ -74,6 +74,11 @@
   <script>
     initTheme();
   </script>
+{% else %}
+  <!-- Dark Mode ist aus: Skripte bekommen immer "light", auch wenn das Gerät auf Dunkel steht (sonst weiße Schrift in Tabellen) -->
+  <script>
+    determineComputedTheme = () => "light";
+  </script>
 {% endif %}
 
 <!-- GeoJSON support via Leaflet -->

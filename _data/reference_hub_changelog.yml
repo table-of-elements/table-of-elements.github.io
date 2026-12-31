@@ -1,0 +1,49 @@
+# Änderungslog des Reference Hub (Seiten: _pages/de/reference-hub/aenderungen.html, _pages/en/reference-hub/changelog.html)
+# Neueste Einträge zuerst. type: new (neu), update (neue Ausgabe oder neuer Inhalt), correction (Korrektur), editorial (Redaktion).
+# refs: Titel genau wie in reference_hub.yml; sie werden automatisch verlinkt (optional).
+- date_de: 31. Dezember 2026
+  date_en: 31 December 2026
+  type: new
+  text_de: 'Domäne Cybersecurity & Informationssicherheit: zwölf neue Detailseiten mit Querverweisen zu anderen Standards.'
+  text_en: 'Cybersecurity & Information Security domain: twelve new detail pages with cross-references to other standards.'
+  refs: [ISO/IEC 27000, NIST CSF 2.0, NIST SP 800, BSI IT-Grundschutz, CIS Controls 8.1, MITRE ATT&CK, MITRE D3FEND, OWASP, IEC 62443, CSA CCM 4.1, Zero Trust, SABSA]
+- date_de: 31. Dezember 2026
+  date_en: 31 December 2026
+  type: editorial
+  text_de: 'Definitionen in den Domänen Projektmanagement und IT-Service-Management einfacher und verständlicher formuliert.'
+  text_en: 'Definitions in the Project Management and IT Service Management domains rewritten in simpler language.'
+  refs: [PMBOK Guide, IPMA ICB, PRINCE2, Agile, ISO 21500, ITIL, COBIT 7, ISO/IEC 20000, 'ISO/IEC 38500:2024', FitSM, SIAM, VeriSM]
+- date_de: 31. Dezember 2026
+  date_en: 31 December 2026
+  type: new
+  text_de: 'Änderungslog eingeführt.'
+  text_en: 'Changelog introduced.'
+- date_de: 31. Dezember 2026
+  date_en: 31 December 2026
+  type: correction
+  text_de: 'Tabellen sind jetzt auch auf Geräten mit dunklem Erscheinungsbild lesbar, zum Beispiel auf dem iPad.'
+  text_en: 'Tables are now readable on devices set to dark appearance, for example on an iPad.'
+- date_de: 30. Dezember 2026
+  date_en: 30 December 2026
+  type: correction
+  text_de: 'Kleinere Korrekturen, beim IPMA ICB außerdem eine Quelle ergänzt.'
+  text_en: 'Minor corrections; one source added for IPMA ICB.'
+  refs: [PMBOK Guide, IPMA ICB, PRINCE2]
+- date_de: 30. Dezember 2026
+  date_en: 30 December 2026
+  type: new
+  text_de: 'Domäne IT-Service-Management & IT-Governance: sieben neue Detailseiten mit Querverweisen zu anderen Standards.'
+  text_en: 'IT Service Management & IT Governance domain: seven new detail pages with cross-references to other standards.'
+  refs: [ITIL, COBIT 7, ISO/IEC 20000, 'ISO/IEC 38500:2024', FitSM, SIAM, VeriSM]
+- date_de: 30. Dezember 2026
+  date_en: 30 December 2026
+  type: update
+  text_de: 'Übersichtsgrafiken um passende Elemente der Table of PM Elements ergänzt, Darstellung auf Mobilgeräten verbessert.'
+  text_en: 'Matching elements from the Table of PM Elements added to the maps; display on mobile devices improved.'
+  refs: [IPMA ICB, PRINCE2]
+- date_de: 29. Dezember 2026
+  date_en: 29 December 2026
+  type: new
+  text_de: 'Start des Reference Hub mit der Übersicht über 88 Referenzen und sechs Detailseiten zur Domäne Projektmanagement.'
+  text_en: 'Launch of the Reference Hub with an overview of 88 references and six detail pages in the Project Management domain.'
+  refs: [PMBOK Guide, IPMA ICB, PRINCE2, Agile, ISO 21500, Table of PM Elements]

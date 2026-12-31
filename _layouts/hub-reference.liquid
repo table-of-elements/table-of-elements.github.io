@@ -10,8 +10,7 @@ layout: default
 </nav>
 <h1>{{ page.title | escape }}</h1>
 <p class="toe-hub-subtitle">{{ page.subtitle | escape }}</p>
-{% if page.notice %}<p class="toe-hub-key">{{ page.notice | escape }}</p>
-{% endif %}<nav class="toe-hub-sections" aria-label="Sections">
+<nav class="toe-hub-sections" aria-label="Sections">
   {% for s in site.data.reference_hub_structure %}
     <a href="#{{ s.id }}"><span class="toe-hub-step" style="background:{{ s.color }}">{{ forloop.index }}</span>{{ s.title_en | escape }}</a>
   {% endfor %}

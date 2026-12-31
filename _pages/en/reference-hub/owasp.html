@@ -1,0 +1,129 @@
+---
+horizontal: true
+lang: en
+layout: hub-reference
+permalink: /en/reference-hub/owasp/
+domain: "03"
+title: "OWASP Application Security"
+subtitle: "Top 10:2025 | ASVS 5.0.0 | API Security Top 10:2023 · awareness and verification reference set"
+description: "OWASP application security: definition, project roles, Top 10:2025 categories, working elements, records and sources."
+---
+
+<h2 id="definition" style="background:#c1e5ff">1. Definition</h2>
+
+<h3 class="toe-hub-sub">What are the OWASP references?</h3>
+
+<div class="toe-hub-key">
+<p>Free resources from the OWASP community for building secure applications. The Top 10 lists raise awareness of important risks for web applications and APIs, while the ASVS provides requirements to test against. Each project has its own versions.</p>
+<p>Independent editorial overview. The projects are published by the OWASP Foundation; this page does not replace them.</p>
+</div>
+
+<h2 id="overview" style="background:#89ffd7">2. Overview</h2>
+
+<h3>Project roles</h3>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/owasp-06a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/owasp-06a.svg" width="1195" height="364" loading="lazy" alt="Project roles: Top 10:2025 · ASVS 5.0.0 · API Security Top 10:2023 · Awareness of ten common web-risk themes – not a verification checklist · Verification requirements for modern applications and services · stable, 30 May 2025 · API-specific attention: authorization, resource use, sensitive flows, dependencies · SAMM · WSTG · Maturity model for the software-security programme – organizational practice, not proof that one application passes · Versioned test guidance: v4.2 released, v5.0 in development – do not treat development pages as a fixed release"></a>
+</figure>
+
+<p class="toe-hub-small">Record project, version and exact requirement locator – never an unqualified “OWASP compliant” label.</p>
+
+<h2 id="core-concepts" style="background:#f4f49f">3. Core Concepts</h2>
+
+<ul class="toe-hub-cards">
+<li style="--toe-hub-dot:#a8cfff"><strong>Awareness versus requirements</strong><br>Risk themes guide attention; verification needs explicit requirements and evidence.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>Application context</strong><br>Assets, trust boundaries, privileges and failure consequences determine relevant assurance.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong>Versioned requirement reference</strong><br>Record a project/version and exact requirement locator rather than an unqualified “OWASP compliant” label.</li>
+</ul>
+
+<h2 id="structure" style="background:#efba81">4. Structure</h2>
+
+<h3>Top 10:2025 categories</h3>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">ID</th><th scope="col">Category</th></tr></thead>
+<tbody>
+<tr><th scope="row">A01</th><td data-label="Category">Broken Access Control</td></tr>
+<tr><th scope="row">A02</th><td data-label="Category">Security Misconfiguration</td></tr>
+<tr><th scope="row">A03</th><td data-label="Category">Software Supply Chain Failures</td></tr>
+<tr><th scope="row">A04</th><td data-label="Category">Cryptographic Failures</td></tr>
+<tr><th scope="row">A05</th><td data-label="Category">Injection</td></tr>
+<tr><th scope="row">A06</th><td data-label="Category">Insecure Design</td></tr>
+<tr><th scope="row">A07</th><td data-label="Category">Authentication Failures</td></tr>
+<tr><th scope="row">A08</th><td data-label="Category">Software or Data Integrity Failures</td></tr>
+<tr><th scope="row">A09</th><td data-label="Category">Security Logging and Alerting Failures</td></tr>
+<tr><th scope="row">A10</th><td data-label="Category">Mishandling of Exceptional Conditions</td></tr>
+</tbody></table></div>
+
+<p class="toe-hub-small">Publisher short labels [owtop]. Passing checks for the ten awareness categories does not establish ASVS coverage.</p>
+
+<h2 id="detailed-elements" style="background:#f58e97">5. Detailed Elements</h2>
+
+<h3>Working elements</h3>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">Working element</th><th scope="col">Decision and evidence to establish</th></tr></thead>
+<tbody>
+<tr><th scope="row">Requirement selection</th><td data-label="Decision and evidence to establish">Verification requirements for a defined system; record exclusions with rationale.</td></tr>
+<tr><th scope="row">Design review</th><td data-label="Decision and evidence to establish">Trace sensitive data and privileged operations across boundaries before relying on code scanning.</td></tr>
+<tr><th scope="row">Evidence strategy</th><td data-label="Decision and evidence to establish">Combine design, code/configuration and behaviour checks; record each method’s limits.</td></tr>
+<tr><th scope="row">Defect response</th><td data-label="Decision and evidence to establish">Prioritize by exploitable context and business consequence; verify the fix.</td></tr>
+<tr><th scope="row">Procurement language</th><td data-label="Decision and evidence to establish">Specify project/version, scope, evidence and acceptance – not generic OWASP compliance.</td></tr>
+</tbody></table></div>
+
+<h3>Suggested records</h3>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong>Application assurance scope</strong> system boundary, important flows, selected requirements, testing responsibility.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>Verification record</strong> requirement locator, method, evidence, result, unresolved limitation.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong>Release decision</strong> residual issues, remediation/compensation, accountable acceptance, retest trigger.</li>
+</ul>
+
+<h3>Related frameworks</h3>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong>NIST references</strong> wider organizational risk and secure operations.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>ITSM</strong> service ownership.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong><a href="/en/reference-hub/csa-ccm/">CSA CCM</a></strong> cloud responsibility context.</li>
+<li style="--toe-hub-dot:#efba81"><strong><a href="/en/reference-hub/zero-trust/">Zero Trust</a></strong> resource-access architecture.</li>
+<li style="--toe-hub-dot:#f58e97"><strong>OWASP GenAI material</strong> belongs with the Hub’s AI/compliance coverage.</li>
+</ul>
+
+<h3>Go deeper: other standards by project</h3>
+
+{% include toe/go-deeper.liquid slug="owasp" %}
+
+<p class="toe-hub-small">Underlined references have their own page in the Hub; the others will follow. The colour bar shows the Hub domain. The selection is our own editorial work: it shows where a topic continues, not that the standards are equivalent.</p>
+
+<h2 id="strengths-weaknesses" style="background:#b3adf7">6. Strengths &amp; Weaknesses</h2>
+
+<div class="toe-hub-cols">
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Strengths</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#89ffd7">Connects developer learning with verification work.</li>
+<li style="--toe-hub-dot:#89ffd7">Projects address different application-security needs.</li>
+<li style="--toe-hub-dot:#89ffd7">ASVS requirements and versioned WSTG tests link acceptance criteria to repeatable verification.</li>
+<li style="--toe-hub-dot:#89ffd7">Supports integration into software delivery.</li>
+<li style="--toe-hub-dot:#89ffd7">Public project resources aid consistent terminology.</li>
+</ul>
+</div>
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Weaknesses and limitations</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#f58e97">Passing the ten awareness categories does not establish ASVS coverage or organizational maturity.</li>
+<li style="--toe-hub-dot:#f58e97">Project releases do not share one universal OWASP version.</li>
+<li style="--toe-hub-dot:#f58e97">Automated tools cannot prove all application requirements.</li>
+<li style="--toe-hub-dot:#f58e97">A requirement set needs contextual selection and competent testing.</li>
+<li style="--toe-hub-dot:#f58e97">No organization-wide certification follows from using these references.</li>
+</ul>
+</div>
+</div>
+
+<p class="toe-hub-small">Editorial assessment, 07 December 2026 – judgements on usefulness and limits, not publisher claims or an empirical ranking.</p>
+
+<h2 id="sources-version" style="background:#a8cfff">7. Sources &amp; Version</h2>
+
+<p><a href="https://top10.owasp.org/2025/">[owtop] OWASP Top 10:2025</a></p>
+<p><a href="https://asvs.owasp.org/">[owasvs] OWASP ASVS – stable release 5.0.0, 30 May 2025</a></p>
+<p><a href="https://owasp.org/projects/api-security-project">[owapi] OWASP API Security Project – API Security Top 10 2023</a></p>
+<p><a href="https://owaspsamm.org/">[owsamm] OWASP SAMM – software assurance maturity model</a></p>
+<p><a href="https://owasp.org/projects/web-security-testing-guide">[owwstg] OWASP WSTG – v4.2 released, v5.0 in development</a></p>

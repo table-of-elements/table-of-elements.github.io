@@ -1,0 +1,127 @@
+---
+horizontal: true
+lang: en
+layout: hub-reference
+permalink: /en/reference-hub/iec-62443/
+domain: "03"
+title: "IEC 62443"
+subtitle: "Industrial automation and control systems security · selected parts 1-1, 2-1, 2-4, 3-2, 3-3, 4-1, 4-2"
+description: "IEC 62443: definition, selected parts by responsibility, zones and conduits, security levels, Cyber Resilience Act watch and sources."
+---
+
+<h2 id="definition" style="background:#c1e5ff">1. Definition</h2>
+
+<h3 class="toe-hub-sub">What is IEC 62443?</h3>
+
+<div class="toe-hub-key">
+<p>A series of international standards for protecting industrial control systems, for example in factories, against cyberattacks. It sets out what is expected of everyone involved: the operators, their service providers, and those who build the systems and components.</p>
+<p>Independent editorial overview. The standards are published by IEC; this page does not replace them.</p>
+</div>
+
+<h2 id="overview" style="background:#89ffd7">2. Overview</h2>
+
+<h3>Selected parts by responsibility</h3>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/iec-62443-06a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/iec-62443-06a.svg" width="1195" height="384" loading="lazy" alt="Selected parts by responsibility: TS 62443-1-1:2009 · terminology, concepts and models – Technical Specification, foundation for the series · Asset owner · Service provider · System · Component / product · 2-1:2024 · Security programme for operating IACS · 2-4:2023 · Integration and maintenance processes · 3-2:2020 · Risk assessment, zones/conduits, target levels · 4-1:2018 · Secure product-development lifecycle · 3-3:2013 · System requirements, 7 FRs, capability levels · 4-2:2019 + COR1:2022 · Component technical requirements"></a>
+</figure>
+
+<p class="toe-hub-small">Family members do not share one edition year. Distinguish the IEC edition from an ISA adoption with a different year.</p>
+
+<h2 id="core-concepts" style="background:#f4f49f">3. Core Concepts</h2>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">Concept</th><th scope="col">Editorial explanation</th></tr></thead>
+<tbody>
+<tr><th scope="row">System under consideration</th><td data-label="Editorial explanation">Define the industrial environment and interfaces to be assessed.</td></tr>
+<tr><th scope="row">Zones / conduits</th><td data-label="Editorial explanation">Group relevant assets and communication paths for risk and security design.</td></tr>
+<tr><th scope="row">Target security level</th><td data-label="Editorial explanation">A risk/design objective – not a generic maturity score or an unverified achieved level.</td></tr>
+</tbody></table></div>
+
+<h2 id="structure" style="background:#efba81">4. Structure</h2>
+
+<h3>Security levels – three perspectives</h3>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/iec-62443-07a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/iec-62443-07a.svg" width="1195" height="170" loading="lazy" alt="Security levels – three perspectives: Target level (3-2) · selected through risk assessment and zone/conduit design · System capability (3-3) · system requirements against the seven foundational requirements · Component capability (4-2) · technical requirements for individual components"></a>
+</figure>
+
+<p><strong>A 4-2 component assessment does not establish that the complete system meets its 3-3 requirements or the selected target level.</strong></p>
+
+<p class="toe-hub-small">A certification statement must identify scheme, subject and scope; a product assessment does not certify the operating plant.</p>
+
+<h3>Regulatory watch – Cyber Resilience Act</h3>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">Item</th><th scope="col">Meaning and practical boundary</th></tr></thead>
+<tbody>
+<tr><th scope="row">CRA link (Hub domain 06)</th><td data-label="Meaning and practical boundary">DKE lists EN IEC 62443 supporting OT amendment work in the CRA standardization programme.</td></tr>
+<tr><th scope="row">Status November 2026</th><td data-label="Meaning and practical boundary">4-1 / 4-2 prAA in the standards-development workflow – no Official Journal citation, no automatic CRA conformity.</td></tr>
+<tr><th scope="row">Watch item</th><td data-label="Meaning and practical boundary">Monitor EN IEC 62443-4-2:2019/prAA and related 4-1 / 3-3 work; no final 2026 amendment is claimed.</td></tr>
+</tbody></table></div>
+
+<h2 id="detailed-elements" style="background:#f58e97">5. Detailed Elements</h2>
+
+<h3>Working elements</h3>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">Working element</th><th scope="col">Decision and evidence to establish</th></tr></thead>
+<tbody>
+<tr><th scope="row">Boundary and consequence</th><td data-label="Decision and evidence to establish">Operating functions, dependencies, potential physical/production consequences.</td></tr>
+<tr><th scope="row">Role allocation</th><td data-label="Decision and evidence to establish">Separate owner obligations, integrator/maintenance services, supplier product responsibilities.</td></tr>
+<tr><th scope="row">Architecture rationale</th><td data-label="Decision and evidence to establish">Risk-informed zone/conduit design; document necessary communication.</td></tr>
+<tr><th scope="row">Lifecycle handover</th><td data-label="Decision and evidence to establish">Evidence, maintenance access, patch/support assumptions, end-of-life responsibilities.</td></tr>
+<tr><th scope="row">Assurance claim</th><td data-label="Decision and evidence to establish">Exact part, edition, assessed subject, certificate limits, remaining deployment conditions.</td></tr>
+</tbody></table></div>
+
+<p class="toe-hub-small">Records: IACS scope and interface map · security design record · supplier/handover agreement.</p>
+
+<h3>Related frameworks</h3>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong><a href="/en/reference-hub/iso-iec-27000/">ISO/IEC 27001</a></strong> organizational ISMS context.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong><a href="/en/reference-hub/mitre-attack/">ATT&amp;CK ICS</a></strong> threat-behaviour perspective.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong><a href="/en/reference-hub/bsi-it-grundschutz/">BSI</a>, <a href="/en/reference-hub/cis-controls/">CIS</a>, <a href="/en/reference-hub/zero-trust/">Zero Trust</a></strong> selected practices – industrial applicability needs engineering judgement.</li>
+</ul>
+
+<h3>Go deeper: other standards by responsibility</h3>
+
+{% include toe/go-deeper.liquid slug="iec-62443" %}
+
+<p class="toe-hub-small">Underlined references have their own page in the Hub; the others will follow. The colour bar shows the Hub domain. The selection is our own editorial work: it shows where a topic continues, not that the standards are equivalent.</p>
+
+<h2 id="strengths-weaknesses" style="background:#b3adf7">6. Strengths &amp; Weaknesses</h2>
+
+<div class="toe-hub-cols">
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Strengths</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#89ffd7">The owner / service-provider / system / component split makes responsibilities explicit.</li>
+<li style="--toe-hub-dot:#89ffd7">Connects risk assessment with system design.</li>
+<li style="--toe-hub-dot:#89ffd7">Separates system and component perspectives.</li>
+<li style="--toe-hub-dot:#89ffd7">Supports structured supplier discussions.</li>
+<li style="--toe-hub-dot:#89ffd7">Helps define meaningful assurance boundaries.</li>
+</ul>
+</div>
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Weaknesses and limitations</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#f58e97">Family members do not share a single edition year.</li>
+<li style="--toe-hub-dot:#f58e97">Legacy assets may not support desired technical capabilities.</li>
+<li style="--toe-hub-dot:#f58e97">A 4-2 component assessment does not establish 3-3 system conformity or the target level.</li>
+<li style="--toe-hub-dot:#f58e97">Safety and cybersecurity need coordinated but distinct analysis.</li>
+<li style="--toe-hub-dot:#f58e97">Full normative texts and evaluation schemes require separate access and expertise.</li>
+</ul>
+</div>
+</div>
+
+<p class="toe-hub-small">Editorial assessment, 07 December 2026 – judgements on usefulness and limits, not publisher claims or an empirical ranking.</p>
+
+<h2 id="sources-version" style="background:#a8cfff">7. Sources &amp; Version</h2>
+
+<p><a href="https://webstore.iec.ch/en/publication/62883">[iec21] IEC 62443-2-1:2024 – asset-owner security programme</a></p>
+<p><a href="https://webstore.iec.ch/en/publication/67631">[iec24] IEC 62443-2-4:2023, ed. 2 – service-provider programme</a></p>
+<p><a href="https://webstore.iec.ch/en/publication/30727">[iec32] IEC 62443-3-2:2020 – risk, zones/conduits, target levels</a></p>
+<p><a href="https://webstore.iec.ch/en/publication/33615">[iec41] IEC 62443-4-1:2018 – secure product development</a></p>
+<p><a href="https://webstore.iec.ch/en/publication/34421">[iec42] IEC 62443-4-2:2019 with COR1:2022 – component requirements</a></p>
+<p><a href="https://webstore.iec.ch/en/publication/7029">[iec11] IEC TS 62443-1-1:2009 – terminology, concepts and models</a></p>
+<p><a href="https://webstore.iec.ch/en/publication/7033">[iec33] IEC 62443-3-3:2013 with 2014 corrigendum – system requirements</a></p>
+<p><a href="https://www.dke.de/resource/blob/2435170/5d7e3f4d3e618a55b436ae98972e12dc/normungsprojekte-zum-cra-data.pdf">[iecwatch] DKE – CRA standardization projects, November 2026</a></p>

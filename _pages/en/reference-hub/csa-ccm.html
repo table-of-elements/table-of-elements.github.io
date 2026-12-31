@@ -1,0 +1,135 @@
+---
+horizontal: true
+lang: en
+layout: hub-reference
+permalink: /en/reference-hub/csa-ccm/
+domain: "03"
+title: "CSA Cloud Controls Matrix"
+subtitle: "Cloud security control and assurance framework · CCM / CAIQ v4.1, artifact date 27 January 2026"
+description: "CSA CCM v4.1: definition, release components, shared responsibility per control, companion resources, working elements and sources."
+---
+
+<h2 id="definition" style="background:#c1e5ff">1. Definition</h2>
+
+<h3 class="toe-hub-sub">What is the CCM?</h3>
+
+<div class="toe-hub-key">
+<p>A catalogue of security and privacy measures for cloud services, published by the Cloud Security Alliance. It helps clarify who is responsible for what: the cloud provider, the customer or both. It can also be used to assess providers.</p>
+<p>Independent editorial overview. The CCM is published by the Cloud Security Alliance; this page does not replace it.</p>
+</div>
+
+<h2 id="overview" style="background:#89ffd7">2. Overview</h2>
+
+<h3>Release components (v4.1)</h3>
+
+<p><strong>207</strong> controls · <strong>17</strong> domains · <strong>27 Jan 2026</strong> artifact date</p>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/csa-ccm-06a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/csa-ccm-06a.svg" width="1195" height="179" loading="lazy" alt="Release components (v4.1): Control matrix · CAIQ · Implementation / auditing guidance · Mappings and metrics · Use the workbook for exact IDs and wording · Reference questionnaire vs. STAR Level 1 submission form · Customize to the service scope · Support integration – not automatic equivalence"></a>
+</figure>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff">Different announcement dates do not redefine the artifact version.</li>
+</ul>
+
+<p class="toe-hub-small">Older overview counts can conflict with release-specific records – the versioned artifact is the baseline.</p>
+
+<h2 id="core-concepts" style="background:#f4f49f">3. Core Concepts</h2>
+
+<ul class="toe-hub-cards">
+<li style="--toe-hub-dot:#a8cfff"><strong>Shared responsibility</strong><br>Specify who implements, operates and supplies evidence for each relevant control.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>CCM versus CAIQ</strong><br>Control expectations and assessment questions are related but not the same artifact.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong>Scope and service model</strong><br>Cloud service boundaries and provider/customer roles affect applicability and evidence.</li>
+</ul>
+
+<h2 id="structure" style="background:#efba81">4. Structure</h2>
+
+<h3>Shared responsibility – per control</h3>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/csa-ccm-07a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/csa-ccm-07a.svg" width="1195" height="99" loading="lazy" alt="Shared responsibility – per control: Versioned control ID · Applicability · Provider role · Customer role · Evidence owner"></a>
+</figure>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong>Who implements, operates, evidences?</strong> specify it for each relevant control – including shared or inherited arrangements.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>Service model matters</strong> allocation varies across IaaS, PaaS and SaaS contracts; a generic provider answer cannot settle the customer boundary.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong>Provider evidence</strong> check what a report or certificate covers, its period and exclusions – not only a ‘yes’ answer.</li>
+<li style="--toe-hub-dot:#efba81"><strong>Customer implementation</strong> record remaining work in identity, configuration, monitoring and recovery.</li>
+</ul>
+
+<h3>Companion resources</h3>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">Resource</th><th scope="col">Meaning and practical boundary</th></tr></thead>
+<tbody>
+<tr><th scope="row">CCM v4.1 Implementation Guidelines</th><td data-label="Meaning and practical boundary">27 January 2026 – interpret a control in the actual cloud service; record allocation and local evidence.</td></tr>
+<tr><th scope="row">AI Controls Matrix (AICM) v1.1</th><td data-label="Meaning and practical boundary">Artifact dated 22 June 2026 – AI-specific companion; links to Hub domain 06. CCM alone does not cover AI risks.</td></tr>
+<tr><th scope="row">v4.1 transition timeline</th><td data-label="Meaning and practical boundary">February 2026 – programme transition rules are separate from adopting the v4.1 source content.</td></tr>
+</tbody></table></div>
+
+<h2 id="detailed-elements" style="background:#f58e97">5. Detailed Elements</h2>
+
+<h3>Working elements</h3>
+
+<div class="toe-hub-table"><table>
+<thead><tr><th scope="col">Working element</th><th scope="col">Decision and evidence to establish</th></tr></thead>
+<tbody>
+<tr><th scope="row">Service boundary</th><td data-label="Decision and evidence to establish">Actual services, regions, deployment pattern, data and important third parties.</td></tr>
+<tr><th scope="row">Responsibility decision</th><td data-label="Decision and evidence to establish">Allocate each relevant capability; handle shared or inherited arrangements explicitly.</td></tr>
+<tr><th scope="row">Provider evidence</th><td data-label="Decision and evidence to establish">Scope, period and exclusions of reports or certificates.</td></tr>
+<tr><th scope="row">Customer implementation</th><td data-label="Decision and evidence to establish">Remaining customer work in identity, configuration, monitoring, recovery.</td></tr>
+<tr><th scope="row">Version transition</th><td data-label="Decision and evidence to establish">Programme-specific transition rules separate from v4.1 source content.</td></tr>
+</tbody></table></div>
+
+<p class="toe-hub-small">Records: cloud responsibility register · assurance review · exit/resilience record.</p>
+
+<h3>Related frameworks</h3>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong><a href="/en/reference-hub/iso-iec-27000/">ISO/IEC 27001</a> and <a href="/en/reference-hub/nist-csf/">CSF</a></strong> management and outcome context.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong><a href="/en/reference-hub/cis-controls/">CIS Controls</a></strong> operational safeguards.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong><a href="/en/reference-hub/zero-trust/">Zero Trust</a></strong> access decisions.</li>
+<li style="--toe-hub-dot:#efba81"><strong><a href="/en/reference-hub/owasp/">OWASP</a></strong> application assurance.</li>
+<li style="--toe-hub-dot:#f58e97"><strong>ITSM</strong> operating responsibilities.</li>
+</ul>
+
+<p class="toe-hub-small">CCM complements rather than replaces those references; AICM v1.1 adds AI-specific coverage (domain 06).</p>
+
+<h3>Go deeper: other standards by topic</h3>
+
+{% include toe/go-deeper.liquid slug="csa-ccm" %}
+
+<p class="toe-hub-small">Underlined references have their own page in the Hub; the others will follow. The colour bar shows the Hub domain. The selection is our own editorial work: it shows where a topic continues, not that the standards are equivalent.</p>
+
+<h2 id="strengths-weaknesses" style="background:#b3adf7">6. Strengths &amp; Weaknesses</h2>
+
+<div class="toe-hub-cols">
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Strengths</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#89ffd7">Requires identifying which party implements each selected security responsibility.</li>
+<li style="--toe-hub-dot:#89ffd7">Combines control and assessment perspectives.</li>
+<li style="--toe-hub-dot:#89ffd7">Supports provider/customer evidence discussions.</li>
+<li style="--toe-hub-dot:#89ffd7">Domain structure aids cross-functional coverage.</li>
+<li style="--toe-hub-dot:#89ffd7">Versioned mappings support integration work.</li>
+</ul>
+</div>
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Weaknesses and limitations</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#f58e97">A questionnaire answer is not independent assurance.</li>
+<li style="--toe-hub-dot:#f58e97">Allocation varies across IaaS, PaaS and SaaS contracts.</li>
+<li style="--toe-hub-dot:#f58e97">Older overview counts can conflict with release-specific records.</li>
+<li style="--toe-hub-dot:#f58e97">A mapping cannot establish regulatory compliance.</li>
+<li style="--toe-hub-dot:#f58e97">STAR submission or certification depends on its own programme rules.</li>
+</ul>
+</div>
+</div>
+
+<p class="toe-hub-small">Editorial assessment, 07 December 2026 – judgements on usefulness and limits, not publisher claims or an empirical ranking.</p>
+
+<h2 id="sources-version" style="background:#a8cfff">7. Sources &amp; Version</h2>
+
+<p><a href="https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1">[csa] CSA – CCM and CAIQ v4.1, 27 January 2026</a></p>
+<p><a href="https://cloudsecurityalliance.org/artifacts/introductory-guidance-to-ccm">[csag] CSA – Introductory Guidance to CCM, February 2026</a></p>
+<p><a href="https://cloudsecurityalliance.org/blog/2026/02/19/ccm-v4-1-transition-timeline">[csatrans] CSA – v4.1 transition timeline, February 2026</a></p>
+<p><a href="https://cloudsecurityalliance.org/artifacts/ccmv4-1-implementation-guidelines">[csaimpl] CSA – CCMv4.1 Implementation Guidelines, 27 January 2026</a></p>
+<p><a href="https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1">[aicm] CSA – AI Controls Matrix v1.1, 22 June 2026</a></p>

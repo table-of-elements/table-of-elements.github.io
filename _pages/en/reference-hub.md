@@ -28,8 +28,8 @@ description: "Reference Hub: an overview of 88 standards, frameworks and regulat
 
 {% include toe/reference-hub-structure.liquid %}
 
-<p class="toe-hub-wip"><strong>Work in progress:</strong> The Reference Hub is still being built. You can already click the white tiles; the grey ones do not have a page yet.<br><strong>Language:</strong> The detail pages are available in English only.<br><strong>Feedback:</strong> Found a mistake or have a suggestion? Write to us at <a href="mailto:{{ site.email }}?subject=Reference%20Hub">{{ site.email }}</a>.</p>
+<p class="toe-hub-wip"><strong>Work in progress:</strong> The Reference Hub is still being built. You can already click the white tiles; the grey ones do not have a page yet.<br><strong>Language:</strong> The detail pages are available in English only.<br><strong>Changes:</strong> See the <a href="/en/reference-hub/changelog/">changelog</a> for what is new or has been revised.<br><strong>Feedback:</strong> Found a mistake or have a suggestion? Write to us at <a href="mailto:{{ site.email }}?subject=Reference%20Hub">{{ site.email }}</a>.</p>
 
 {% include toe/reference-hub.liquid %}
 
-<p class="toe-hub-note">All standards and trademarks mentioned belong to their respective owners. The Reference Hub does not replace the original publications. As of December 2026.</p>
+<p class="toe-hub-note">All standards and trademarks mentioned belong to their respective owners. The Reference Hub does not replace the original publications. As of December 2026. <a href="/en/reference-hub/changelog/">View changelog</a></p>

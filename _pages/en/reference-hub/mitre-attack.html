@@ -1,0 +1,119 @@
+---
+horizontal: true
+lang: en
+layout: hub-reference
+permalink: /en/reference-hub/mitre-attack/
+domain: "03"
+title: "MITRE ATT&CK®"
+subtitle: "Adversary-behaviour knowledge base · website/catalogue baseline v20.1, checked 7 December 2026"
+description: "MITRE ATT&CK: definition, knowledge model, release cadence and AI context, detection engineering cycle, records and sources."
+---
+
+<h2 id="definition" style="background:#c1e5ff">1. Definition</h2>
+
+<h3 class="toe-hub-sub">What is ATT&amp;CK?</h3>
+
+<div class="toe-hub-key">
+<p>A public knowledge base from MITRE that describes how attackers behave. It sorts what has been observed in real attacks by goal and technique. Security teams use it to understand threats and to check whether they would notice them. On its own, it does not show how well an organization is protected.</p>
+<p>Independent editorial overview. ATT&amp;CK is published by MITRE; this page does not replace it.</p>
+</div>
+
+<h2 id="overview" style="background:#89ffd7">2. Overview</h2>
+
+<h3>Knowledge model</h3>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/mitre-attack-06a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/mitre-attack-06a.svg" width="1195" height="313" loading="lazy" alt="Knowledge model: Enterprise · Mobile · ICS · Tactic · purpose of an action · Technique · behaviour pursuing it · Sub-technique · more specific variant · Procedure · concrete observed use · Context objects · Groups · software · campaigns – supporting intelligence context · Defensive resources (since v18) · Detection Strategies · Analytics · Data Components"></a>
+</figure>
+
+<p class="toe-hub-small">Behaviour objects connect through stable identifiers. v18 (28 October 2025) deprecated Data Sources – pin the source version in each detection mapping.</p>
+
+<h2 id="core-concepts" style="background:#f4f49f">3. Core Concepts</h2>
+
+<ul class="toe-hub-cards">
+<li style="--toe-hub-dot:#a8cfff"><strong>Tactic</strong><br>The purpose served by an adversary action in the knowledge model.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>Technique / sub-technique</strong><br>The behaviour and more specific variant used to pursue that purpose.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong>Procedure and context</strong><br>A concrete observed use requires sources, confidence and relevance to the local environment.</li>
+</ul>
+
+<h2 id="structure" style="background:#efba81">4. Structure</h2>
+
+<h3>Release cadence and AI context</h3>
+
+<figure class="toe-hub-fig">
+<a href="/assets/img/hub/mitre-attack-07a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/mitre-attack-07a.svg" width="1195" height="195" loading="lazy" alt="Release cadence and AI context: 28 Oct 2025 · 6 Aug 2026 · 13 Oct 2026 · Dec 2026 · v18: Detection Strategies and Analytics; Data Sources deprecated · v19.2: first Agile release between biannual cycles · Start of the v20 release period · v20.1: checked website baseline"></a>
+</figure>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong>Cadence</strong> established biannual cycle (April/October) plus Agile releases – monitor both channels.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>AI coverage</strong> v20 adds AI-focused/AI-enabled Enterprise techniques, including direct and indirect prompt injection.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong>MITRE ATLAS</strong> separate AI adversary knowledge resource – keep the namespace; cross-reference Hub domain 06.</li>
+</ul>
+
+<h2 id="detailed-elements" style="background:#f58e97">5. Detailed Elements</h2>
+
+<h3>Editorial detection engineering cycle</h3>
+
+<figure class="toe-hub-fig" style="max-width:926px">
+<a href="/assets/img/hub/mitre-attack-08a.svg" data-hub-zoom title="Click to enlarge"><img src="/assets/img/hub/mitre-attack-08a.svg" width="926" height="403" loading="lazy" alt="Editorial detection engineering cycle: Threat selection · Mapping maintenance · Telemetry · Threat- · informed · defense · Authorized validation · Detection hypothesis"></a>
+</figure>
+
+<p class="toe-hub-small">Choose behaviours from credible scenarios – do not aim to colour every matrix cell. Validation only within an approved, scoped test.</p>
+
+<h3>Suggested records</h3>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong>Threat scenario record</strong> behaviour IDs, affected resources, source confidence, business consequence.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong>Detection coverage record</strong> data, analytics owner, validation evidence, limitations, response action.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong>Exercise review</strong> authorized scope, observations, gaps, changes verified after remediation.</li>
+</ul>
+
+<h3>Related frameworks</h3>
+
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#a8cfff"><strong><a href="/en/reference-hub/mitre-d3fend/">MITRE D3FEND</a></strong> reasoning about countermeasure mechanisms.</li>
+<li style="--toe-hub-dot:#89ffd7"><strong><a href="/en/reference-hub/nist-csf/">NIST CSF</a> and <a href="/en/reference-hub/iso-iec-27000/">ISO/IEC 27001</a></strong> connect findings with risk decisions.</li>
+<li style="--toe-hub-dot:#f4f49f"><strong><a href="/en/reference-hub/cis-controls/">CIS Controls</a></strong> prioritized safeguards.</li>
+<li style="--toe-hub-dot:#efba81"><strong><a href="/en/reference-hub/iec-62443/">IEC 62443</a></strong> industrial security – not interchangeable with ATT&amp;CK ICS.</li>
+</ul>
+
+<h3>Go deeper: other standards by area of use</h3>
+
+{% include toe/go-deeper.liquid slug="mitre-attack" %}
+
+<p class="toe-hub-small">Underlined references have their own page in the Hub; the others will follow. The colour bar shows the Hub domain. The selection is our own editorial work: it shows where a topic continues, not that the standards are equivalent.</p>
+
+<h2 id="strengths-weaknesses" style="background:#b3adf7">6. Strengths &amp; Weaknesses</h2>
+
+<div class="toe-hub-cols">
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Strengths</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#89ffd7">Provides a common language for adversary behaviour.</li>
+<li style="--toe-hub-dot:#89ffd7">Connects intelligence with defensive engineering.</li>
+<li style="--toe-hub-dot:#89ffd7">Versioned release data explain why a mapping changed after a release.</li>
+<li style="--toe-hub-dot:#89ffd7">Stable identifiers help maintain traceability.</li>
+<li style="--toe-hub-dot:#89ffd7">Separate domains make environmental scope visible.</li>
+</ul>
+</div>
+<div class="toe-hub-col"><h3 class="toe-hub-sub">Weaknesses and limitations</h3>
+<ul class="toe-hub-list">
+<li style="--toe-hub-dot:#f58e97">Known behaviours do not represent every possible threat.</li>
+<li style="--toe-hub-dot:#f58e97">Matrix colouring can exaggerate real coverage.</li>
+<li style="--toe-hub-dot:#f58e97">A technique-to-control link is not evidence of prevention.</li>
+<li style="--toe-hub-dot:#f58e97">Relevant behaviour and telemetry vary by environment.</li>
+<li style="--toe-hub-dot:#f58e97">Major, Agile and patch releases affect different objects – review at object level.</li>
+</ul>
+</div>
+</div>
+
+<p class="toe-hub-small">Editorial assessment, 07 December 2026 – judgements on usefulness and limits, not publisher claims or an empirical ranking.</p>
+
+<h2 id="sources-version" style="background:#a8cfff">7. Sources &amp; Version</h2>
+
+<p><a href="https://attack.mitre.org/resources/versions/">[attackv] MITRE ATT&amp;CK – version history (current website v20.1)</a></p>
+<p><a href="https://attack.mitre.org/">[attack] MITRE ATT&amp;CK – objects, matrices and defensive resources</a></p>
+<p><a href="https://attack.mitre.org/resources/learn-more-about-attack/">[attacklearn] MITRE – ATT&amp;CK design and learning resources</a></p>
+<p><a href="https://attack.mitre.org/resources/updates/updates-october-2026/">[at20] MITRE ATT&amp;CK – October 2026 v20 release notes</a></p>
+<p><a href="https://attack.mitre.org/resources/updates/updates-october-2025/">[at18] MITRE ATT&amp;CK – October 2025 v18 release notes</a></p>
+<p><a href="https://attack.mitre.org/resources/updates/updates-august-2026/">[atagile] MITRE ATT&amp;CK – August 2026 v19.2, first Agile release</a></p>
+<p><a href="https://atlas.mitre.org/">[atlas] MITRE ATLAS – AI threat-knowledge resource</a></p>
